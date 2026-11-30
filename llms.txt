@@ -1,11 +1,11 @@
 # Chaofan Tao (陶超凡)
 
-> Chaofan Tao is an AI researcher at LegoX (https://intellegox.net/), an open-source effort on agentic data, training infrastructure, evaluation, and models for coding agents. He is also a researcher at Huawei Foundation Model Lab. His work covers LLM coding agents, agentic reinforcement learning, agentic data and environments, multimodal LLM reasoning, and efficient LLM training and inference. He received his PhD from The University of Hong Kong (advised by Prof. Ngai Wong and Prof. Ping Luo, MMLAB@HKU) and his bachelor's degree from the Yingcai Honors College, UESTC. His paper on generative language model quantization received the ACL 2022 Outstanding Paper Award.
+> Chaofan Tao is an AI researcher at LegoX (https://intellegox.net/), an open-source effort on agentic data, training infrastructure, evaluation, and models for coding agents. His work covers LLM coding agents, agentic reinforcement learning, agentic data and environments, multimodal LLM reasoning, and efficient LLM training and inference. He received his PhD from The University of Hong Kong (advised by Prof. Ngai Wong and Prof. Ping Luo, MMLAB@HKU) and his bachelor's degree from the Yingcai Honors College, UESTC. His paper on generative language model quantization received the ACL 2022 Outstanding Paper Award.
 
 Key facts:
 
 - Name: Chaofan Tao (Chinese: 陶超凡)
-- Primary affiliation: LegoX; also Huawei Foundation Model Lab
+- Primary affiliation: LegoX
 - Education: PhD, The University of Hong Kong; bachelor's degree, Yingcai Honors College, University of Electronic Science and Technology of China
 - Research areas: coding agents, software-engineering agents (SWE-bench), terminal agents, agentic RL, multimodal LLMs, quantization and pruning, KV cache compression, scaling laws
 - Award: ACL 2022 Outstanding Paper Award
