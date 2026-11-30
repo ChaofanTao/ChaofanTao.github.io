@@ -5,7 +5,7 @@ sitemap: false
 ---
 # Chaofan Tao (陶超凡): full publication list
 
-> AI researcher at LegoX and Huawei Foundation Model Lab working on LLM coding agents, agentic RL, agentic data and environments, and efficient LLM training and inference. PhD, The University of Hong Kong. ACL 2022 Outstanding Paper Award. Homepage: {{ site.url }}/ · Summary: {{ site.url }}/llms.txt
+> AI researcher at LegoX working on LLM coding agents, agentic RL, agentic data and environments, and efficient LLM training and inference. PhD, The University of Hong Kong. ACL 2022 Outstanding Paper Award. Homepage: {{ site.url }}/ · Summary: {{ site.url }}/llms.txt
 {% for group in site.data.homepage.groups %}
 {% assign papers = site.data.homepage.publications | where: "group", group.id %}
 ## {{ group.title }}

@@ -550,12 +550,10 @@ redirect_from:
       "jobTitle": "AI Researcher",
       "description": "Chaofan Tao (陶超凡) is an AI researcher at LegoX working on LLM coding agents, agentic reinforcement learning, agentic data and environments, and efficient LLM training and inference. He received his PhD from The University of Hong Kong and an ACL 2022 Outstanding Paper Award.",
       "worksFor": [
-        { "@id": "{{ legox_id }}" },
-        { "@type": "Organization", "name": "Huawei Foundation Model Lab", "parentOrganization": { "@type": "Organization", "name": "Huawei Technologies", "url": "https://www.huawei.com/" } }
+        { "@id": "{{ legox_id }}" }
       ],
       "affiliation": [
-        { "@id": "{{ legox_id }}" },
-        { "@type": "Organization", "name": "Huawei Foundation Model Lab" }
+        { "@id": "{{ legox_id }}" }
       ],
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "The University of Hong Kong", "url": "https://www.hku.hk/" },
@@ -650,7 +648,7 @@ redirect_from:
       {% include figure.liquid loading="eager" path="assets/img/prof_pic.png" class="img-fluid" sizes="(max-width: 640px) 128px, 220px" alt="Portrait of Chaofan Tao (陶超凡)" cache_bust=true %}
     </div>
     <div class="home-intro" id="biography">
-      <p>I am a researcher and developer at Huawei Foundation Model Lab, working on <strong>coding agents</strong>, <strong>agentic data and environments</strong>, and <strong>efficient training and inference infrastructure</strong>. I received my PhD from <a href="https://www.hku.hk/">The University of Hong Kong</a>, advised by <a href="https://www.eee.hku.hk/~nwong/">Prof. Ngai Wong</a> and <a href="http://luoping.me/">Prof. Ping Luo</a>, as a member of the <a href="https://mmlab.hk/">MMLAB@HKU</a> family. I completed my bachelor's degree at the Yingcai Honors College of the University of Electronic Science and Technology of China. Previously, I interned at Sea AI Lab, Amazon Web Services, Huawei, and SenseTime. My work on generative model quantization received an <a href="https://aclanthology.org/2022.acl-long.331/">ACL 2022 Outstanding Paper Award</a>. My work has appeared at ICLR, ICML, NeurIPS, ICSE, ACL, EMNLP, COLM, and ECCV, as well as related journals.</p>
+      <p>My research focuses on <strong>coding agents</strong>, <strong>agentic data and environments</strong>, and <strong>efficient training and inference infrastructure</strong>. I received my PhD from <a href="https://www.hku.hk/">The University of Hong Kong</a>, advised by <a href="https://www.eee.hku.hk/~nwong/">Prof. Ngai Wong</a> and <a href="http://luoping.me/">Prof. Ping Luo</a>, as a member of the <a href="https://mmlab.hk/">MMLAB@HKU</a> family. I completed my bachelor's degree at the Yingcai Honors College of the University of Electronic Science and Technology of China. My work on generative model quantization received an <a href="https://aclanthology.org/2022.acl-long.331/">ACL 2022 Outstanding Paper Award</a>. My work has appeared at ICLR, ICML, NeurIPS, ICSE, ACL, EMNLP, COLM, and ECCV, as well as related journals.</p>
       <div class="home-actions">
         <a class="home-button home-primary" href="mailto:tcftrees@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
         <a class="home-button" href="https://scholar.google.com/citations?user=gjmfLroAAAAJ">Google Scholar</a>

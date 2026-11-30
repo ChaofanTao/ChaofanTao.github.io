@@ -4,7 +4,7 @@ cv:
   email: tcftrees@gmail.com
   location: Hong Kong / Shenzhen
   website: https://chaofantao.top
-  summary: Researcher and developer at Huawei Foundation Model Lab working on agentic coding, reasoning, and efficient machine learning.
+  summary: Researcher and developer working on agentic coding, reasoning, and efficient machine learning.
   social_networks:
     - network: GitHub
       username: ChaofanTao
@@ -18,13 +18,6 @@ cv:
       - institution: University of Electronic Science and Technology of China
         area: Computer Science
         studyType: Bachelor's degree, Yingcai Honors College
-    Experience:
-      - company: Huawei Foundation Model Lab
-        position: Researcher and Developer
-        location: China
-        start_date: ""
-        end_date: Present
-        summary: Research on agentic coding, reasoning, and efficient machine learning.
     Awards:
       - title: ACL 2022 Outstanding Paper Award
         authors:
