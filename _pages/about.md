@@ -636,7 +636,7 @@ redirect_from:
   <nav class="home-section-links" aria-label="Page sections" data-homepage-navigation>
     <a href="#projects">Projects</a>
     <a href="{{ '/research/' | relative_url }}">Research</a>
-    <a href="#publications">Publications</a>
+    <a href="#all-publications">Publications</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -728,35 +728,8 @@ redirect_from:
     </div>
   </section>
 
-  <section class="home-section" id="publications" aria-labelledby="selected-heading">
-    <div class="home-section-heading" id="publications-2022">
-      <h2 id="selected-heading">Selected publications</h2>
-      <a href="#all-publications">All {{ site.data.homepage.publications.size }} publications <span aria-hidden="true">↓</span></a>
-    </div>
-    {% assign selected_papers = site.data.homepage.publications | where_exp: "paper", "paper.selected_order" | sort: "selected_order" %}
-    <ol class="home-paper-list">
-      {% for paper in selected_papers %}
-        <li class="home-paper">
-          <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
-          <p class="home-paper-meta">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.award %} · <a class="home-award" href="{{ paper.award_url }}">Outstanding Paper Award</a>{% endif %}</p>
-          <p class="home-paper-authors">{{ paper.short_authors | escape | replace: 'Chaofan Tao', '<strong>Chaofan Tao</strong>' }}</p>
-          <p class="home-paper-takeaway">{{ paper.takeaway | escape }}</p>
-          <div class="home-resources" aria-label="Resources for {{ paper.title | escape }}">
-            <a href="{{ paper.url | escape }}">Paper</a>
-            {% if paper.code %}<a href="{{ paper.code | escape }}">Code</a>{% endif %}
-            {% if paper.repository %}<a href="{{ paper.repository | escape }}">GitHub</a>{% endif %}
-            {% if paper.slides %}<a href="{{ paper.slides | escape }}">Slides</a>{% endif %}
-            {% if paper.data %}<a href="{{ paper.data | escape }}">Data</a>{% endif %}
-            {% for resource in paper.resources %}<a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>{% endfor %}
-            {% if paper.demo %}<a href="{{ paper.demo | escape }}">Demo</a>{% endif %}
-          </div>
-        </li>
-      {% endfor %}
-    </ol>
-  </section>
-
   <section class="home-section" id="all-publications" aria-labelledby="all-publications-heading">
-    <div class="home-section-heading"><h2 id="all-publications-heading">All publications <span class="home-count">since 2022</span></h2></div>
+    <div class="home-section-heading" id="publications"><h2 id="all-publications-heading"><span id="publications-2022">All publications</span> <span class="home-count">since 2022</span></h2></div>
     <p class="home-section-description">Browse by topic. Each paper includes its full author list and a Chinese summary under “Authors &amp; 中文摘要”. Research essays on each theme: <a href="{{ '/research/agentic-intelligence/' | relative_url }}">agentic intelligence</a> and <a href="{{ '/research/efficient-ml-ai-infrastructure/' | relative_url }}">efficient ML and AI infrastructure</a>.</p>
     {% for group in site.data.homepage.groups %}
       {% assign papers = site.data.homepage.publications | where: "group", group.id %}
