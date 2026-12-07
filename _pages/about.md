@@ -681,8 +681,6 @@ redirect_from:
           <a href="https://arxiv.org/abs/2612.00862">Paper</a>
           <a href="https://github.com/LegoX/LegoReview">Code</a>
           <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Task">Tasks</a>
-          <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Traj">Trajectories</a>
-          <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Bench">Benchmark</a>
           <a href="https://huggingface.co/Lego-X/LegoReview-35B-A3B">Model</a>
         </div>
       </article>
