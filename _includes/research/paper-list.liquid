@@ -13,6 +13,7 @@
           {% if paper.code %}<a href="{{ paper.code | escape }}">Code</a>{% endif %}
           {% if paper.repository %}<a href="{{ paper.repository | escape }}">GitHub</a>{% endif %}
           {% if paper.data %}<a href="{{ paper.data | escape }}">Data</a>{% endif %}
+          {% for resource in paper.resources %}<a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>{% endfor %}
           {% if paper.slides %}<a href="{{ paper.slides | escape }}">Slides</a>{% endif %}
           {% if paper.demo %}<a href="{{ paper.demo | escape }}">Demo</a>{% endif %}
         </div>

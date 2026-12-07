@@ -2,7 +2,7 @@
 layout: default
 title: About
 permalink: /
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-07
 redirect_from:
   - /about/
   - /about.html
@@ -601,7 +601,7 @@ redirect_from:
       "description": "An open-source effort connecting agentic data, training infrastructure, evaluation, and models for coding agents.",
       "sameAs": ["https://github.com/LegoX", "https://huggingface.co/Lego-X"]
     },
-    {% assign projects = "LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;Lego-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/Lego-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.;Terminal-Lego|https://intellegox.net/blog/terminal-lego/|https://github.com/SWE-Lego/terminal-lego|Executable tasks and grounded interaction trajectories for terminal-agent training.;SWE-Lego|https://intellegox.net/blog/swe-lego/|https://github.com/LegoX/SWE-Lego|A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning." | split: ";" %}
+    {% assign projects = "ProgramGen|https://arxiv.org/abs/2612.03336|https://github.com/LegoX/ProgramGen|ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.;LegoReview|https://arxiv.org/abs/2612.00862|https://github.com/LegoX/LegoReview|LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.;LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;LEGO-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/LEGO-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training." | split: ";" %}
     {% for project in projects %}
     {% assign p = project | split: "|" %}
     {
@@ -664,6 +664,29 @@ redirect_from:
     <p class="home-section-description">I am actively involved in <a href="https://intellegox.net/"><strong>LegoX</strong></a>, an open-source effort connecting agentic data, training infrastructure, evaluation, and models.</p>
     <div class="home-project-grid">
       <article class="home-project">
+        <p class="home-project-kind">Long-horizon coding agents</p>
+        <h3><a href="https://arxiv.org/abs/2612.03336">ProgramGen</a></h3>
+        <p>ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.</p>
+        <div class="home-resources" aria-label="ProgramGen resources">
+          <a href="https://arxiv.org/abs/2612.03336">Paper</a>
+          <a href="https://github.com/LegoX/ProgramGen">Code</a>
+          <a href="https://huggingface.co/datasets/Lego-X/ProgramGen">Data</a>
+        </div>
+      </article>
+      <article class="home-project">
+        <p class="home-project-kind">Agentic code review</p>
+        <h3><a href="https://arxiv.org/abs/2612.00862">LegoReview</a></h3>
+        <p>LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.</p>
+        <div class="home-resources" aria-label="LegoReview resources">
+          <a href="https://arxiv.org/abs/2612.00862">Paper</a>
+          <a href="https://github.com/LegoX/LegoReview">Code</a>
+          <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Task">Tasks</a>
+          <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Traj">Trajectories</a>
+          <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Bench">Benchmark</a>
+          <a href="https://huggingface.co/Lego-X/LegoReview-35B-A3B">Model</a>
+        </div>
+      </article>
+      <article class="home-project">
         <p class="home-project-kind">Data &amp; environments</p>
         <h3><a href="https://intellegox.net/blog/legoflow/">LegoFlow</a></h3>
         <p>An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.</p>
@@ -675,32 +698,12 @@ redirect_from:
       </article>
       <article class="home-project">
         <p class="home-project-kind">Training infrastructure</p>
-        <h3><a href="https://intellegox.net/blog/lego-rl/">Lego-RL</a></h3>
+        <h3><a href="https://intellegox.net/blog/lego-rl/">LEGO-RL</a></h3>
         <p>Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.</p>
-        <div class="home-resources" aria-label="Lego-RL resources">
+        <div class="home-resources" aria-label="LEGO-RL resources">
           <a href="https://intellegox.net/blog/lego-rl/">Overview</a>
           <a href="https://github.com/LegoX/Lego-RL">Code</a>
           <a href="https://huggingface.co/collections/Lego-X/lego-rl">Models &amp; data</a>
-        </div>
-      </article>
-      <article class="home-project">
-        <p class="home-project-kind">Terminal agents</p>
-        <h3><a href="https://intellegox.net/blog/terminal-lego/">Terminal-Lego</a></h3>
-        <p>Executable tasks and grounded interaction trajectories for terminal-agent training, using 30× fewer examples in the reported comparison.</p>
-        <div class="home-resources" aria-label="Terminal-Lego resources">
-          <a href="https://intellegox.net/blog/terminal-lego/">Overview</a>
-          <a href="https://github.com/SWE-Lego/terminal-lego">Code</a>
-          <a href="https://huggingface.co/datasets/SWE-Lego/Terminal-Lego-15k">Data</a>
-        </div>
-      </article>
-      <article class="home-project">
-        <p class="home-project-kind">Coding agents</p>
-        <h3><a href="https://intellegox.net/blog/swe-lego/">SWE-Lego</a></h3>
-        <p>A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning.</p>
-        <div class="home-resources" aria-label="SWE-Lego resources">
-          <a href="https://intellegox.net/blog/swe-lego/">Overview</a>
-          <a href="https://github.com/LegoX/SWE-Lego">Code</a>
-          <a href="https://arxiv.org/abs/2601.01426">Paper</a>
         </div>
       </article>
     </div>
@@ -725,6 +728,7 @@ redirect_from:
             {% if paper.repository %}<a href="{{ paper.repository | escape }}">GitHub</a>{% endif %}
             {% if paper.slides %}<a href="{{ paper.slides | escape }}">Slides</a>{% endif %}
             {% if paper.data %}<a href="{{ paper.data | escape }}">Data</a>{% endif %}
+            {% for resource in paper.resources %}<a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>{% endfor %}
             {% if paper.demo %}<a href="{{ paper.demo | escape }}">Demo</a>{% endif %}
           </div>
         </li>
@@ -752,6 +756,7 @@ redirect_from:
                 {% if paper.repository %}<a href="{{ paper.repository | escape }}">GitHub</a>{% endif %}
                 {% if paper.slides %}<a href="{{ paper.slides | escape }}">Slides</a>{% endif %}
                 {% if paper.data %}<a href="{{ paper.data | escape }}">Data</a>{% endif %}
+                {% for resource in paper.resources %}<a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>{% endfor %}
                 {% if paper.demo %}<a href="{{ paper.demo | escape }}">Demo</a>{% endif %}
               </div>
               <details class="home-paper-details">
