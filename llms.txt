@@ -34,11 +34,6 @@ Key facts:
 
 ## Selected publications
 
-- [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) (arXiv 2026): Real repositories become tasks in which agents build programs from specifications or reproduce the behavior of a reference program.
-- [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](https://arxiv.org/abs/2612.00862) (arXiv 2026): Pull request discussions and revisions reveal which review comments led to fixes and which reviewers withdrew.
-- [GameSWE: Evaluating Coding Agents in Live Game Runtimes](https://arxiv.org/abs/2611.39516) (arXiv 2026): GameSWE tests changes to game mods inside the running game, where success depends on the host, its events and other mods.
-- [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://arxiv.org/abs/2611.34232) (NeurIPS 2026): OS-Omni checks whether an agent leaves applications in the requested state after a long workflow, including tasks that span a desktop and a phone.
-- [Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization](https://arxiv.org/abs/2612.05192) (arXiv 2026): Combining unit and property-based tests gives coding agents feedback they can use to interpret requirements, check solutions and repair faults.
 - [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](https://arxiv.org/abs/2601.01426) (arXiv 2026): A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning.
 - [Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies](https://arxiv.org/abs/2407.13623) (NeurIPS 2024): Compute-optimal vocabulary scaling connects tokenizer design with model size and training budgets.
 - [Compression of Generative Pre-trained Language Models via Quantization](https://arxiv.org/abs/2203.10705) (ACL 2022 Outstanding Paper Award): Quantization methods that compress generative language models while preserving generation quality.
