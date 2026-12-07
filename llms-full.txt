@@ -15,6 +15,60 @@ REAgent turns issue descriptions into structured, information-rich requirements,
 
 中文摘要：REAgent 先把问题描述整理成明确的需求，找出遗漏和含糊之处，再逐步补全，用来指导代码修复。研究关注的是：需求是否清楚，会怎样影响补丁质量。
 
+### ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents
+
+- Venue: arXiv 2026
+- Authors: Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King
+- Paper: https://arxiv.org/abs/2612.03336
+- Code: https://github.com/LegoX/ProgramGen
+- Data: https://huggingface.co/datasets/Lego-X/ProgramGen
+
+ProgramGen builds runnable workspaces from real repositories. Agents either implement a specification and run the original tests or reproduce a program from its observable behavior and run generated tests.
+
+中文摘要：ProgramGen 将真实代码仓库转化为可运行、可验证的长程编程环境。正向任务要求智能体根据规格实现项目，用原仓库的测试验收。逆向任务隐藏源码，要求智能体复现参考程序的行为，并用自动生成的测试验证。训练仅使用 2,585 条轨迹，就提升了模型在两类任务上的通过率。
+
+### LegoReview: Scaling Code Review Data with Verification from Pull Request Histories
+
+- Venue: arXiv 2026
+- Authors: Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, Conghao Xiong, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai
+- Paper: https://arxiv.org/abs/2612.00862
+- Code: https://github.com/LegoX/LegoReview
+
+LegoReview reconstructs the code that reviewers saw and follows each finding through later discussion and edits. From 556,000 merged pull requests, it builds 168,000 review tasks and 60,000 verified trajectories.
+
+中文摘要：LegoReview 还原审查时的代码版本，结合后续讨论和修改，判断哪些意见被采纳、修复、撤回或驳回。研究从 55.6 万个已合并的拉取请求中构建了 16.8 万个审查任务和 6 万条经验证的轨迹。联合训练也提升了功能实现和问题修复能力。
+
+### GameSWE: Evaluating Coding Agents in Live Game Runtimes
+
+- Venue: arXiv 2026
+- Authors: Hui Shen, Zhihan Liu, Xingzhi Li, Sihan Xu, Yifei Zuo, Wenhao Chai, Jisen Li, Zhuoran Yin, Changyi Yang, Chenyang Zhao, Wenjie Qu, Xianbang Wang, Xuesong Ye, Yunta Hsieh, Jiaxuan Luo, Zhuhan Bao, Zhengshen He, Yunge Wen, Jianing Ma, Guobin Zhang, Xin Wang, Zhongwei Wan, Hangrui Cao, Yuqing Jian, Shatong Zhu, Yifeng Liu, Xueshen Liu, Minkyoung Cho, Boyuan Zheng, Hei Ting (Una) Chan, Zesen Zhao, Jingxuan Zhang, Hengyuan Zhang, Zunhai Su, Jing Xiong, Chaofan Tao, Ziheng Zhang, Kejing Xia, Xing Wei, Yuchen Jiang, Rui Hu, Xutao Ma, Zhen Qi, Zhen Zhang, Ping Zhang, Yichi Chen, Simo Zhang, Mengyao Wen, Xin Xu, Jiawei Lu, Yifan Zhang, Deyang Luorong, Ziyu Liu, Jirong Yang, Ruoke Zhang, Chenwei Wu, Minchen Luo, Yuanshuo Lu, Xiaoyin Qu, Qiao Xiao, Xinyuan Dai, Sangyu Pan, Muhammad Khaquan, Haizhong Zheng, Rui Sun, Zhongzhu Zhou, Yuwei Fang, Tianfu Fu, Kai Zhang, Ngai Wong, Mi Zhang, Zhaoran Wang
+- Paper: https://arxiv.org/abs/2611.39516
+
+GameSWE evaluates 150 repair and implementation tasks across 12 games. Tests run inside the game or its server with the required mods installed, exposing failures that local checks miss.
+
+中文摘要：GameSWE 从 12 款游戏的开源模组中构建了 150 个修复和开发任务。评测将提交的代码和依赖模组一起加载到真实游戏或服务器中，检查功能是否生效、已有行为是否保持。许多本地检查通过的修改在实际运行时仍会失败。
+
+### OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms
+
+- Venue: NeurIPS 2026
+- Authors: Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, Nan Zheng, Hangxiang Chen, Shengyang Tao, Deyang Luorong, Yifeng Liu, Jingxuan Zhang, Chaofan Tao, Yuren Wang, Jiaqi Mo, Rui Hu, Xing Wei, Xiaofeng Liu, Xin Xu, Han Wu, Mengyao Wen, Guobin Zhang, Shatong Zhu, Hei Ting Una Chan, Sicheng Chen, Kai Zhang, Mengkang Hu, Zhongwei Wan, Xin Wang, Chuanyang Zheng, Ziheng Zhang, Hengyuan Zhang, Zunhai Su, Kanzhi Cheng, Dehan Kong, Yian Wang, Hanrong Zhang, Jiawei Lu, Yifan Zhang, Junnan Li, Changyi Yang, Jintao Qu, Wenyao Gao, Jiaxuan Luo, Jiaxin Deng, Yuhao Chen, Xuesong Ye, Jingwen Gu, Yichi Zhang, Qun Lou, Shen Yan, Ben Athiwaratkun, Qiushi Sun, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong
+- Paper: https://arxiv.org/abs/2611.34232
+- Code: https://github.com/OS-Copilot/OS-Omni
+
+OS-Omni evaluates computer use across Windows, Ubuntu, macOS, iOS, Android and the web. Its first 300 tasks include 12 workflows that cross devices. Executable checks inspect the final application state.
+
+中文摘要：OS-Omni 在桌面、移动端和网页环境中评测智能体完成长流程任务的能力。首版共 300 个任务，其中 12 个需要在电脑与安卓手机之间协作。评测通过程序检查应用的最终状态，例如日历或账户中的更改是否真正保存。
+
+### Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization
+
+- Venue: arXiv 2026
+- Authors: Chaohang Wen, Zhao Tian, Shiqi Kuang, Chaofan Tao, Shaowei Wang, Xiaohui Li, Haoli Bai, Lifeng Shang, Junjie Chen
+- Paper: https://arxiv.org/abs/2612.05192
+
+Test-Centric Code Generation combines unit and property-based tests, checks their syntax and cross-validates them by execution. The surviving tests guide requirement interpretation, verification and repair.
+
+中文摘要：该方法结合单元测试和基于性质的测试，覆盖更多程序行为，再通过语法检查和交叉执行筛选可靠测试。模型在理解需求、验证代码和修复错误时都使用这些测试。研究在三个模型和六个基准上评估了这一方法。
+
 ### SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving
 
 - Venue: arXiv 2026
