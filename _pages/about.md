@@ -13,6 +13,7 @@ redirect_from:
 <style>
   .home-page {
     --home-muted: #59616b;
+    --home-project-label: #900c89;
     --home-action-text: #ffffff;
     padding-bottom: 1rem;
     line-height: 1.65;
@@ -20,6 +21,7 @@ redirect_from:
 
   html[data-theme="dark"] .home-page {
     --home-muted: #b5bdc8;
+    --home-project-label: #78d6ed;
     --home-action-text: #08191e;
   }
 
@@ -200,8 +202,9 @@ redirect_from:
 
   .home-page .home-project-kind {
     margin-bottom: 0.35rem;
-    color: var(--home-muted);
-    font-size: 0.78rem;
+    color: var(--home-project-label);
+    font-size: 0.86rem;
+    font-weight: 600;
     letter-spacing: 0.015em;
   }
 
