@@ -601,14 +601,14 @@ redirect_from:
       "description": "An open-source effort connecting agentic data, training infrastructure, evaluation, and models for coding agents.",
       "sameAs": ["https://github.com/LegoX", "https://huggingface.co/Lego-X"]
     },
-    {% assign projects = "ProgramGen|https://arxiv.org/abs/2612.03336|https://github.com/LegoX/ProgramGen|ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.;LegoReview|https://arxiv.org/abs/2612.00862|https://github.com/LegoX/LegoReview|LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.;LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;LEGO-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/LEGO-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training." | split: ";" %}
+    {% assign projects = "ProgramGen|https://arxiv.org/abs/2612.03336|https://github.com/LegoX/ProgramGen|ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.;LegoReview|https://arxiv.org/abs/2612.00862|https://github.com/LegoX/LegoReview|LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.;LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;LEGO-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/LEGO-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.;UXInteract|https://uxinteract.intellegox.net/||UXInteract uses 141 executable coding tasks to assess how well agents solve problems and adapt to user feedback across turns.|https://huggingface.co/datasets/Lego-X/UXInteract;Terminal-Lego|https://intellegox.net/blog/terminal-lego/|https://github.com/LegoX/Terminal-Lego|Terminal-Lego studies which interaction traces help agents learn to use a terminal and how feedback from the environment shapes their next actions." | split: ";" %}
     {% for project in projects %}
     {% assign p = project | split: "|" %}
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "{% if p[2] == empty %}Dataset{% else %}SoftwareSourceCode{% endif %}",
       "name": {{ p[0] | jsonify }},
       "url": {{ p[1] | jsonify }},
-      "codeRepository": {{ p[2] | jsonify }},
+      {% if p[2] == empty %}"sameAs": {{ p[4] | jsonify }},{% else %}"codeRepository": {{ p[2] | jsonify }},{% endif %}
       "description": {{ p[3] | jsonify }},
       "publisher": { "@id": "{{ legox_id }}" },
       "contributor": { "@id": "{{ person_id }}" }
@@ -702,6 +702,27 @@ redirect_from:
           <a href="https://intellegox.net/blog/lego-rl/">Overview</a>
           <a href="https://github.com/LegoX/Lego-RL">Code</a>
           <a href="https://huggingface.co/collections/Lego-X/lego-rl">Models &amp; data</a>
+        </div>
+      </article>
+      <article class="home-project">
+        <p class="home-project-kind">Human-agent interaction</p>
+        <h3><a href="https://uxinteract.intellegox.net/">UXInteract</a></h3>
+        <p>UXInteract uses 141 executable coding tasks to assess how well agents solve problems and adapt to user feedback across turns.</p>
+        <div class="home-resources" aria-label="UXInteract resources">
+          <a href="https://uxinteract.intellegox.net/">Overview</a>
+          <a href="https://huggingface.co/datasets/Lego-X/UXInteract">Data</a>
+        </div>
+      </article>
+      <article class="home-project">
+        <p class="home-project-kind">Terminal agents</p>
+        <h3><a href="https://intellegox.net/blog/terminal-lego/">Terminal-Lego</a></h3>
+        <p>Terminal-Lego studies which interaction traces help agents learn to use a terminal and how feedback from the environment shapes their next actions.</p>
+        <div class="home-resources" aria-label="Terminal-Lego resources">
+          <a href="https://intellegox.net/blog/terminal-lego/">Overview</a>
+          <a href="https://arxiv.org/abs/2606.03461">Paper</a>
+          <a href="https://github.com/LegoX/Terminal-Lego">Code</a>
+          <a href="https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k">Data</a>
+          <a href="https://huggingface.co/Lego-X/Terminal-Lego-Qwen3-8B">Model</a>
         </div>
       </article>
     </div>
