@@ -21,7 +21,6 @@
       "group": "agentic",
       "abstract_en": "ProgramGen builds runnable workspaces from real repositories. Agents either implement a specification and run the original tests or reproduce a program from its observable behavior and run generated tests.",
       "abstract_zh": "ProgramGen 将真实代码仓库转化为可运行、可验证的长程编程环境。正向任务要求智能体根据规格实现项目，用原仓库的测试验收。逆向任务隐藏源码，要求智能体复现参考程序的行为，并用自动生成的测试验证。训练仅使用 2,585 条轨迹，就提升了模型在两类任务上的通过率。",
-      "selected_order": 1,
       "takeaway": "Real repositories become tasks in which agents build programs from specifications or reproduce the behavior of a reference program.",
       "code": "https://github.com/LegoX/ProgramGen",
       "data": "https://huggingface.co/datasets/Lego-X/ProgramGen"
@@ -36,7 +35,6 @@
       "group": "agentic",
       "abstract_en": "LegoReview reconstructs the code that reviewers saw and follows each finding through later discussion and edits. From 556,000 merged pull requests, it builds 168,000 review tasks and 60,000 verified trajectories.",
       "abstract_zh": "LegoReview 还原审查时的代码版本，结合后续讨论和修改，判断哪些意见被采纳、修复、撤回或驳回。研究从 55.6 万个已合并的拉取请求中构建了 16.8 万个审查任务和 6 万条经验证的轨迹。联合训练也提升了功能实现和问题修复能力。",
-      "selected_order": 2,
       "takeaway": "Pull request discussions and revisions reveal which review comments led to fixes and which reviewers withdrew.",
       "code": "https://github.com/LegoX/LegoReview",
       "resources": [
@@ -68,7 +66,6 @@
       "group": "agentic",
       "abstract_en": "GameSWE evaluates 150 repair and implementation tasks across 12 games. Tests run inside the game or its server with the required mods installed, exposing failures that local checks miss.",
       "abstract_zh": "GameSWE 从 12 款游戏的开源模组中构建了 150 个修复和开发任务。评测将提交的代码和依赖模组一起加载到真实游戏或服务器中，检查功能是否生效、已有行为是否保持。许多本地检查通过的修改在实际运行时仍会失败。",
-      "selected_order": 3,
       "takeaway": "GameSWE tests changes to game mods inside the running game, where success depends on the host, its events and other mods."
     },
     {
@@ -81,7 +78,6 @@
       "group": "agentic",
       "abstract_en": "OS-Omni evaluates computer use across Windows, Ubuntu, macOS, iOS, Android and the web. Its first 300 tasks include 12 workflows that cross devices. Executable checks inspect the final application state.",
       "abstract_zh": "OS-Omni 在桌面、移动端和网页环境中评测智能体完成长流程任务的能力。首版共 300 个任务，其中 12 个需要在电脑与安卓手机之间协作。评测通过程序检查应用的最终状态，例如日历或账户中的更改是否真正保存。",
-      "selected_order": 4,
       "takeaway": "OS-Omni checks whether an agent leaves applications in the requested state after a long workflow, including tasks that span a desktop and a phone.",
       "code": "https://github.com/OS-Copilot/OS-Omni",
       "resources": [
@@ -105,7 +101,6 @@
       "group": "agentic",
       "abstract_en": "Test-Centric Code Generation combines unit and property-based tests, checks their syntax and cross-validates them by execution. The surviving tests guide requirement interpretation, verification and repair.",
       "abstract_zh": "该方法结合单元测试和基于性质的测试，覆盖更多程序行为，再通过语法检查和交叉执行筛选可靠测试。模型在理解需求、验证代码和修复错误时都使用这些测试。研究在三个模型和六个基准上评估了这一方法。",
-      "selected_order": 5,
       "takeaway": "Combining unit and property-based tests gives coding agents feedback they can use to interpret requirements, check solutions and repair faults."
     },
     {
@@ -118,7 +113,7 @@
       "group": "agentic",
       "abstract_en": "SWE-Lego studies supervised fine-tuning for issue resolution using real and synthetic tasks, error masking and a difficulty curriculum, then evaluates verifier-guided selection of candidate patches.",
       "abstract_zh": "SWE-Lego 研究仅靠监督微调能把代码修复做到什么程度。它结合真实与合成任务，保留错误作为上下文但不模仿错误步骤，并按难度安排训练，再用验证器选择候选补丁。",
-      "selected_order": 6,
+      "selected_order": 1,
       "takeaway": "A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning.",
       "code": "https://github.com/LegoX/SWE-Lego",
       "data": "https://huggingface.co/collections/Lego-X/swe-lego"
@@ -352,7 +347,7 @@
       "group": "efficient",
       "abstract_en": "The paper derives compute-optimal vocabulary scaling laws and shows larger models benefit from larger vocabularies, improving downstream accuracy at fixed FLOPs.",
       "abstract_zh": "这项研究把词表大小与模型规模、数据量和算力一起考虑，估计不同预算下更合适的词表。实验表明，即使训练计算量相同，调整词表也能改善下游任务表现。",
-      "selected_order": 7,
+      "selected_order": 2,
       "takeaway": "Compute-optimal vocabulary scaling connects tokenizer design with model size and training budgets.",
       "code": "https://github.com/sail-sg/scaling-with-vocab",
       "demo": "https://huggingface.co/spaces/sail/scaling-with-vocab-demo",
@@ -415,7 +410,7 @@
       "group": "efficient",
       "abstract_en": "It adapts quantization to generative PLMs （e.g. GPT-2, BART）, addressing embedding homogenization with token-level contrastive distillation and module-wise dynamic scaling to achieve 13–14× compression at near full precision.",
       "abstract_zh": "这项工作分析生成模型量化中的两个困难：低精度使词条表示过于相似，不同模块的权重分布又差异较大。它分别用 token 级对比蒸馏和动态量化范围改善这些问题。",
-      "selected_order": 8,
+      "selected_order": 3,
       "takeaway": "Quantization methods that compress generative language models while preserving generation quality.",
       "award": "ACL 2022 Outstanding Paper Award",
       "award_url": "https://aclanthology.org/2022.acl-long.331/"
