@@ -17,11 +17,14 @@ REAgent turns issue descriptions into structured, information-rich requirements,
 
 ### ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents
 
-- Venue: arXiv 2026
+- Venue: ICLR 2027
 - Authors: Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King
 - Paper: https://arxiv.org/abs/2612.03336
 - Code: https://github.com/LegoX/ProgramGen
 - Data: https://huggingface.co/datasets/Lego-X/ProgramGen
+- Blog: https://intellegox.net/blog/programgen/
+- Model: https://huggingface.co/Lego-X/ProgramGen-27B
+- Docs: https://programgen-public-docs.pages.dev/
 
 ProgramGen builds runnable workspaces from real repositories. Agents either implement a specification and run the original tests or reproduce a program from its observable behavior and run generated tests.
 
@@ -29,14 +32,31 @@ ProgramGen builds runnable workspaces from real repositories. Agents either impl
 
 ### LegoReview: Scaling Code Review Data with Verification from Pull Request Histories
 
-- Venue: arXiv 2026
+- Venue: ICLR 2027
 - Authors: Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, Conghao Xiong, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai
 - Paper: https://arxiv.org/abs/2612.00862
 - Code: https://github.com/LegoX/LegoReview
+- Blog: https://intellegox.net/blog/legoreview/
+- Tasks: https://huggingface.co/datasets/Lego-X/LegoReview-Task
+- Trajectories: https://huggingface.co/datasets/Lego-X/LegoReview-Traj
+- Benchmark: https://huggingface.co/datasets/Lego-X/LegoReview-Bench
+- Model: https://huggingface.co/Lego-X/LegoReview-35B-A3B
 
 LegoReview reconstructs the code that reviewers saw and follows each finding through later discussion and edits. From 556,000 merged pull requests, it builds 168,000 review tasks and 60,000 verified trajectories.
 
 中文摘要：LegoReview 还原审查时的代码版本，结合后续讨论和修改，判断哪些意见被采纳、修复、撤回或驳回。研究从 55.6 万个已合并的拉取请求中构建了 16.8 万个审查任务和 6 万条经验证的轨迹。联合训练也提升了功能实现和问题修复能力。
+
+### CktFormalizer: Autoformalization of Natural Language into Circuit Representations
+
+- Venue: ICLR 2027
+- Authors: Jing Xiong, Qi Han, Chenchen Ding, He Xiao, Chaofan Tao, Zunhai Su, Qingyao Yang, Xiachong Feng, Kailai Yang, Ngai Wong
+- Paper: https://arxiv.org/abs/2605.07782
+- Code: https://github.com/menik1126/NL2Chip
+- Project: https://ckt-formalizer.github.io/
+
+CktFormalizer pairs CktLean, a Lean-embedded typed hardware infrastructure with a persistent REPL, with an agentic loop for hardware generation, repair, PPA optimization, and kernel-checked equivalence proofs.
+
+中文摘要：CktFormalizer 在 Lean 中构建了带类型检查与持久 REPL 反馈的硬件基础设施 CktLean，将自然语言需求形式化为可编译至 SystemVerilog 的电路表示，并在智能体循环中结合编译诊断、证明状态、仿真与 PPA 反馈完成硬件生成、修复、优化与等价性证明。
 
 ### GameSWE: Evaluating Coding Agents in Live Game Runtimes
 
@@ -54,6 +74,8 @@ GameSWE evaluates 150 repair and implementation tasks across 12 games. Tests run
 - Authors: Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, Nan Zheng, Hangxiang Chen, Shengyang Tao, Deyang Luorong, Yifeng Liu, Jingxuan Zhang, Chaofan Tao, Yuren Wang, Jiaqi Mo, Rui Hu, Xing Wei, Xiaofeng Liu, Xin Xu, Han Wu, Mengyao Wen, Guobin Zhang, Shatong Zhu, Hei Ting Una Chan, Sicheng Chen, Kai Zhang, Mengkang Hu, Zhongwei Wan, Xin Wang, Chuanyang Zheng, Ziheng Zhang, Hengyuan Zhang, Zunhai Su, Kanzhi Cheng, Dehan Kong, Yian Wang, Hanrong Zhang, Jiawei Lu, Yifan Zhang, Junnan Li, Changyi Yang, Jintao Qu, Wenyao Gao, Jiaxuan Luo, Jiaxin Deng, Yuhao Chen, Xuesong Ye, Jingwen Gu, Yichi Zhang, Qun Lou, Shen Yan, Ben Athiwaratkun, Qiushi Sun, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong
 - Paper: https://arxiv.org/abs/2611.34232
 - Code: https://github.com/OS-Copilot/OS-Omni
+- Project: https://os-copilot.github.io/OS-Omni-Home/
+- VM resources: https://huggingface.co/datasets/Cloudriver/OS-Omni-VM
 
 OS-Omni evaluates computer use across Windows, Ubuntu, macOS, iOS, Android and the web. Its first 300 tasks include 12 workflows that cross devices. Executable checks inspect the final application state.
 
