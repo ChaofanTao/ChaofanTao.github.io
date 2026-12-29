@@ -384,6 +384,74 @@
     line-height: 1.5;
   }
 
+  .research-theses {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border-left: 3px solid var(--global-theme-color);
+    background: var(--global-code-bg-color);
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+
+  .research-theses-label {
+    margin: 0 0 0.55rem;
+    color: var(--research-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .research-theses ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    font-size: 0.94rem;
+  }
+
+  .research-theses li {
+    margin: 0.45rem 0;
+  }
+
+  .research-blog-list {
+    margin: 1rem 0 1.75rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .research-blog-item {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .research-blog-item:first-child {
+    padding-top: 0;
+  }
+
+  .research-blog-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+  }
+
+  .research-blog-item h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .research-blog-date {
+    color: var(--research-muted);
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .research-blog-item p {
+    margin: 0.3rem 0 0;
+    color: var(--research-muted);
+    font-size: 0.9rem;
+  }
+
   @media (max-width: 640px) {
     .research-cards {
       grid-template-columns: minmax(0, 1fr);
@@ -420,7 +488,7 @@
     }
   ]
 }
-</script> <div class="research-page"> <nav class="research-breadcrumb" aria-label="Breadcrumb"> <a href="/">Chaofan Tao</a><span aria-hidden="true">/</span> <span>Research</span> </nav> <h1>Research</h1> <p class="research-lead">I study how AI systems can interact with the environment, learn from the result and be trusted, and how to make all of that affordable. My work has moved from compressing language models, through multimodal learning, to agentic intelligence. The two blogs below walk through some of my previous work with collaborators, and share some of my thoughts: ultra-long-horizon tasks, trustworthy evaluation, and the infrastructure that agentic data demands.</p> <div class="research-cards"> <article class="research-card"> <h2><a href="/research/agentic-intelligence/">Agentic Intelligence</a></h2> <p>From reasoning to agentic reasoning: agentic data pipeline, SFT and RL inside real harnesses, and agentic task review. Thoughts on long-horizon agents, multi-agent collaboration, evaluation, AI for AI and AI for Science.</p> </article> <article class="research-card"> <h2><a href="/research/efficient-ml-ai-infrastructure/">Efficient ML &amp; AI Infrastructure</a></h2> <p>Quantization and pruning, scaling laws, KV caches, test-time scaling, distillation and resilient systems. Thoughts on infrastructure for large-scale agentic scenarios and efficiency.</p> </article> </div> <p>All 33 publications, with English and Chinese summaries, are on the <a href="/#all-publications">homepage</a>.</p> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Chaofan Tao. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> and hosted on GitHub Pages. </div> </footer> <script>
+</script> <div class="research-page"> <nav class="research-breadcrumb" aria-label="Breadcrumb"> <a href="/">Chaofan Tao</a><span aria-hidden="true">/</span> <span>Research</span> </nav> <h1>Research</h1> <p class="research-lead">I study how AI systems interact with real environments, learn from verifiable feedback, and stay affordable at scale. My work has moved from compressing language models and vocabulary scaling, through multimodal reasoning, to coding agents and agentic infrastructure.</p> <h2>Research essays</h2> <p class="research-meta">Personal living essays synthesizing findings, systems trade-offs, and open questions across my work with collaborators.</p> <div class="research-cards"> <article class="research-card"> <h2><a href="/research/agentic-intelligence/">Agentic Intelligence</a></h2> <p>From reasoning to agentic reasoning: verified environments, SFT and RL inside unmodified harnesses, and agentic code review. Perspectives on ultra-long-horizon agents, verification-first teams, evaluation security, AI for AI, and AI for Science.</p> </article> <article class="research-card"> <h2><a href="/research/efficient-ml-ai-infrastructure/">Efficient ML &amp; AI Infrastructure</a></h2> <p>Vocabulary scaling, quantization and pruning, KV-cache compression, asynchronous test-time scaling, distillation, and resilient serving. Perspectives on agentic data infrastructure and trajectory-level efficiency.</p> </article> </div> <h2 id="team-blogs">Selected team blogs (LegoX)</h2> <p class="research-meta">Collaborative engineering and research write-ups co-authored with the <a href="https://intellegox.net/blog/" rel="external nofollow noopener" target="_blank">LegoX team</a>.</p> <ul class="research-blog-list"> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/legoreview/" rel="external nofollow noopener" target="_blank">LegoReview: Scaling Code Review Data with Verification from Pull Request Histories</a></h3> <span class="research-blog-date">Dec 2026</span> </div> <p>Turning discussions and revisions in 556k merged PRs into 168k code-review tasks, 60k verified trajectories, and LegoReview-35B-A3B.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/programgen/" rel="external nofollow noopener" target="_blank">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</a></h3> <span class="research-blog-date">Dec 2026</span> </div> <p>Converting real repositories into 6,122 verified forward/reverse long-horizon environments, 2,585 trajectories, and ProgramGen-27B.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/lego-rl-sao/" rel="external nofollow noopener" target="_blank">Single-Rollout Asynchronous Optimization for Coding Agents: Practice in Lego-RL</a></h3> <span class="research-blog-date">Oct 2026</span> </div> <p>Making single-rollout agentic RL practical with a learned critic, critic warmup, and advantage whitening.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/lego-rl-cross-harness/" rel="external nofollow noopener" target="_blank">How Can Coding-Agent RL Generalize Across Harnesses?</a></h3> <span class="research-blog-date">Oct 2026</span> </div> <p>Comparing mixed-harness RL, single-harness training, and model merging across OpenHands SDK, Claude Code, and OpenCode.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/legoflow-experiments/" rel="external nofollow noopener" target="_blank">Lessons Learned from LegoFlow-SWE</a></h3> <span class="research-blog-date">Sep 2026</span> </div> <p>Empirical findings on task quality, anti-hacking defenses, and reasoning depth when building coding-agent training data.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/legoflow/" rel="external nofollow noopener" target="_blank">LegoFlow: Easy and Interactive Code Data Engineering</a></h3> <span class="research-blog-date">Sep 2026</span> </div> <p>An agent-operable pipeline connecting task curation, trajectory collection, training, and evaluation.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/lego-rl/" rel="external nofollow noopener" target="_blank">Lego-RL: Harness-Native Reinforcement Learning for Coding Agents</a></h3> <span class="research-blog-date">Aug 2026</span> </div> <p>Faithful RL inside unmodified coding-agent harnesses with token-level proxying and MoE routing replay (+6.4 / +5.8 / +9.4 on SWE-bench Verified).</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/swe-review/" rel="external nofollow noopener" target="_blank">SWE-Review: Closing the Loop on Issue Resolution with Agentic Code Review</a></h3> <span class="research-blog-date">Jul 2026</span> </div> <p>Independent repository-level code review that improves patch quality and makes test-time scaling cheaper.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/terminal-lego/" rel="external nofollow noopener" target="_blank">What Makes Interaction Trajectories Effective for Training Terminal Agents?</a></h3> <span class="research-blog-date">Jun 2026</span> </div> <p>Why the strongest solver is not always the best teacher, and how environment-grounded traces improve transfer.</p> </li> <li class="research-blog-item"> <div class="research-blog-head"> <h3><a href="https://intellegox.net/blog/swe-lego/" rel="external nofollow noopener" target="_blank">SWE-Lego: Pushing the Limits of Supervised Fine-Tuning for Software Issue Resolving</a></h3> <span class="research-blog-date">Jan 2026</span> </div> <p>Verified real and synthetic tasks, step-level error masking, difficulty curriculum, and verifier-guided patch selection.</p> </li> </ul> <p>All 33 publications, with English and Chinese summaries, are on the <a href="/#all-publications">homepage</a>.</p> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Chaofan Tao. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> and hosted on GitHub Pages. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
