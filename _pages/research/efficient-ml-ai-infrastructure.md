@@ -4,7 +4,7 @@ title: "Efficient ML & AI Infrastructure"
 description: "Chaofan Tao's research on efficient machine learning and AI infrastructure: quantization and pruning, vocabulary scaling, KV cache compression, fast test-time scaling, distillation and resilient training and serving, and his thoughts on infrastructure for large-scale agentic data, trajectory-level efficiency, very long-horizon runs and AI for Science."
 permalink: /research/efficient-ml-ai-infrastructure/
 research_lang: en
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-29
 og_image: /assets/img/og-image.png
 figure: /assets/img/research/efficiency-lifecycle.svg
 about:
@@ -33,6 +33,16 @@ about:
   <h1>Efficient ML &amp; AI Infrastructure</h1>
   <p class="research-dek">My work in this area began with compressing language models and has moved toward the systems that train agents. In the current era, I think the unit of efficiency is no longer a single forward pass but a whole trajectory, and the infrastructure that produces agentic data becomes as important as the model itself.</p>
   <p class="research-meta">By <a href="{{ '/' | relative_url }}">Chaofan Tao (陶超凡)</a> · Last updated <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time></p>
+
+  <aside class="research-theses" aria-label="Core theses">
+    <p class="research-theses-label">Core theses · 30-second overview</p>
+    <ul>
+      <li><strong>Find the broken uniformity assumption before optimizing.</strong> Vocabulary size, network modules, attention layers, modalities, and teachers are uneven; allocating compute and precision where it matters unlocks clean gains.</li>
+      <li><strong>At scale, waiting dominates arithmetic.</strong> In test-time scaling (ATTS), multi-GPU serving (AnchorTP), and agentic RL (Lego-RL), the biggest speedups come from removing synchronization and recovery stalls.</li>
+      <li><strong>For agents, efficiency is measured per verified trajectory.</strong> Dropping one critical observation can make every step cheaper while making the overall task slower and costlier.</li>
+      <li><strong>Agentic data infrastructure is the new scaling bottleneck.</strong> Verifiable, honest executable environments—and the pipelines that build and grade them—are becoming as decisive as model weights.</li>
+    </ul>
+  </aside>
 
   <p>Most of my work on efficiency began the same way: an existing method failed, or wasted resources, and the useful question was why. Usually the answer was an assumption that had quietly stopped being true. That the tokenizer can be fixed before scaling. That every part of a network tolerates compression equally. That every cached token matters. That waiting for synchronization is free. That GPUs don't fail. That the strongest teacher teaches best. Once the broken assumption is clear, the fix is often simple.</p>
   <p>This page follows those questions through a model's life, from design to compression, memory, serving and transfer, and then to the infrastructure for training agents. The last part is where I think the most important efficiency problems now are.</p>

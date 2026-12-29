@@ -280,11 +280,24 @@ redirect_from:
     font-weight: 500;
   }
 
+  .home-pub-group + .home-pub-group {
+    margin-top: 2.5rem;
+  }
+
+  .home-pub-group-heading {
+    margin: 0 0 1.15rem !important;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.015em;
+  }
+
   .home-publication-group {
-    margin-top: 0.85rem;
+    margin-top: 1rem;
     border: 1px solid var(--global-divider-color);
     border-radius: 0.6rem;
-    padding: 0.9rem 1.15rem;
+    padding: 0.85rem 1.15rem;
   }
 
   .home-publication-group > summary {
@@ -604,7 +617,7 @@ redirect_from:
       "description": "An open-source effort connecting agentic data, training infrastructure, evaluation, and models for coding agents.",
       "sameAs": ["https://github.com/LegoX", "https://huggingface.co/Lego-X"]
     },
-    {% assign projects = "ProgramGen|https://arxiv.org/abs/2612.03336|https://github.com/LegoX/ProgramGen|ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.;LegoReview|https://arxiv.org/abs/2612.00862|https://github.com/LegoX/LegoReview|LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.;LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;LEGO-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/LEGO-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.;UXInteract|https://uxinteract.intellegox.net/||UXInteract uses 141 executable coding tasks to assess how well agents solve problems and adapt to user feedback across turns.|https://huggingface.co/datasets/Lego-X/UXInteract;SWE-Lego|https://arxiv.org/abs/2601.01426|https://github.com/LegoX/SWE-Lego|A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning." | split: ";" %}
+    {% assign projects = "ProgramGen|https://arxiv.org/abs/2612.03336|https://github.com/LegoX/ProgramGen|ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.;LegoReview|https://arxiv.org/abs/2612.00862|https://github.com/LegoX/LegoReview|LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.;LegoFlow|https://intellegox.net/blog/legoflow/|https://github.com/LegoX/LegoFlow|An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.;LEGO-RL|https://intellegox.net/blog/lego-rl/|https://github.com/LegoX/Lego-RL|Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.;UXInteract|https://uxinteract.intellegox.net/||UXInteract uses 141 executable coding tasks to assess how well agents solve problems and adapt to user feedback across turns.|https://huggingface.co/datasets/Lego-X/UXInteract;SWE-Lego|https://arxiv.org/abs/2601.01426|https://github.com/LegoX/SWE-Lego|A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning." | split: ";" %}
     {% for project in projects %}
     {% assign p = project | split: "|" %}
     {
@@ -637,8 +650,8 @@ redirect_from:
 
 <div class="home-page">
   <nav class="home-section-links" aria-label="Page sections" data-homepage-navigation>
-    <a href="#projects">Projects</a>
     <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="#projects">Projects</a>
     <a href="#all-publications">Publications</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -651,11 +664,41 @@ redirect_from:
       {% include figure.liquid loading="eager" path="assets/img/prof_pic.png" class="img-fluid" sizes="(max-width: 640px) 128px, 220px" alt="Portrait of Chaofan Tao (陶超凡)" cache_bust=true %}
     </div>
     <div class="home-intro" id="biography">
-      <p>My research focuses on <strong>coding agents</strong>, <strong>agentic data and environments</strong>, and <strong>efficient training and inference infrastructure</strong>. I received my PhD from <a href="https://www.hku.hk/">The University of Hong Kong</a>, advised by <a href="https://www.eee.hku.hk/~nwong/">Prof. Ngai Wong</a> and <a href="http://luoping.me/">Prof. Ping Luo</a>, as a member of the <a href="https://mmlab.hk/">MMLAB@HKU</a> family. I completed my bachelor's degree at the Yingcai Honors College of the University of Electronic Science and Technology of China. My work on generative model quantization received an <a href="https://aclanthology.org/2022.acl-long.331/">ACL 2022 Outstanding Paper Award</a>. My work has appeared at ICLR, ICML, NeurIPS, ICSE, ACL, EMNLP, COLM, and ECCV, as well as related journals.</p>
+      <p>I work on <strong>coding agents</strong>, <strong>verifiable environments and agentic RL</strong>, and <strong>efficient LLM infrastructure</strong>. A recurring theme in my work is that capability rarely scales on weights alone—it depends on the loop around the model: executable environments that resist shortcuts, faithful post-training inside real harnesses, and systems that make long-horizon compute affordable.</p>
+      <p>With collaborators at <a href="https://intellegox.net/">LegoX</a>, we build open-source environments, datasets, and models for coding agents—including 168k verified code-review tasks, 6,100+ long-horizon repository tasks, and open models from 8B to 35B. I received my PhD from <a href="https://www.hku.hk/">The University of Hong Kong</a> (<a href="https://mmlab.hk/">MMLAB@HKU</a>, advised by <a href="https://www.eee.hku.hk/~nwong/">Prof. Ngai Wong</a> and <a href="http://luoping.me/">Prof. Ping Luo</a>) and BEng from UESTC (Yingcai Honors College). My work includes 30+ papers at ICLR (3 in 2027, 1 Oral in 2026), ICML, NeurIPS, ICSE, ACL (<a href="https://aclanthology.org/2022.acl-long.331/">2022 Outstanding Paper Award</a>), EMNLP, and TMLR.</p>
       <div class="home-actions">
-        <a class="home-button home-primary" href="mailto:tcftrees@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
+        <a class="home-button home-primary" href="{{ '/research/' | relative_url }}">Research essays</a>
         <a class="home-button" href="https://scholar.google.com/citations?user=gjmfLroAAAAJ">Google Scholar</a>
+        <a class="home-button" href="mailto:tcftrees@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
       </div>
+    </div>
+  </section>
+
+  <section class="home-section" id="research" aria-labelledby="research-heading">
+    <div class="home-section-heading">
+      <h2 id="research-heading">Research essays</h2>
+      <a href="{{ '/research/' | relative_url }}">Essays &amp; team blogs <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="home-section-description">Two living essays distilling empirical lessons, systems trade-offs, and open questions across our work.</p>
+    <div class="home-project-grid">
+      <article class="home-project">
+        <p class="home-project-kind">Essay · Agentic loop</p>
+        <h3><a href="{{ '/research/agentic-intelligence/' | relative_url }}">Agentic Intelligence</a></h3>
+        <p>Why the harness is part of the environment, why verification—not generation—is the scaling bottleneck, and what it takes to move from hours-long coding tasks to weeks-long agents.</p>
+        <div class="home-resources" aria-label="Agentic Intelligence essay links">
+          <a href="{{ '/research/agentic-intelligence/' | relative_url }}">Read essay</a>
+          <a href="{{ '/research/agentic-intelligence/#open-questions' | relative_url }}">Open questions</a>
+        </div>
+      </article>
+      <article class="home-project">
+        <p class="home-project-kind">Essay · Systems &amp; scaling</p>
+        <h3><a href="{{ '/research/efficient-ml-ai-infrastructure/' | relative_url }}">Efficient ML &amp; AI Infrastructure</a></h3>
+        <p>From vocabulary scaling laws, quantization, and KV-cache compression to fault-tolerant serving and agentic RL systems—why efficiency for agents is measured per verified trajectory.</p>
+        <div class="home-resources" aria-label="Efficient ML and AI Infrastructure essay links">
+          <a href="{{ '/research/efficient-ml-ai-infrastructure/' | relative_url }}">Read essay</a>
+          <a href="{{ '/research/efficient-ml-ai-infrastructure/#open-questions' | relative_url }}">Open questions</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -664,12 +707,12 @@ redirect_from:
       <h2 id="projects-heading">Recent projects</h2>
       <a href="https://intellegox.net/">Explore LegoX <span aria-hidden="true">↗</span></a>
     </div>
-    <p class="home-section-description">I am actively involved in <a href="https://intellegox.net/"><strong>LegoX</strong></a>, an open-source effort connecting agentic data, training infrastructure, evaluation, and models.</p>
+    <p class="home-section-description">Built with the <a href="https://intellegox.net/"><strong>LegoX</strong></a> team, an open-source effort connecting agentic data, training infrastructure, evaluation, and models.</p>
     <div class="home-project-grid">
       <article class="home-project">
-        <p class="home-project-kind">Long-horizon coding agents</p>
+        <p class="home-project-kind">Long-horizon coding agents · ICLR 2027</p>
         <h3><a href="https://arxiv.org/abs/2612.03336">ProgramGen</a></h3>
-        <p>ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.</p>
+        <p>Turns real repositories into 6,122 runnable long-horizon tasks where agents implement a specification or reproduce a reference program from behavior, released with ProgramGen-27B.</p>
         <div class="home-resources" aria-label="ProgramGen resources">
           <a href="https://intellegox.net/blog/programgen/">Overview</a>
           <a href="https://arxiv.org/abs/2612.03336">Paper</a>
@@ -679,9 +722,9 @@ redirect_from:
         </div>
       </article>
       <article class="home-project">
-        <p class="home-project-kind">Agentic code review</p>
+        <p class="home-project-kind">Agentic code review · ICLR 2027</p>
         <h3><a href="https://arxiv.org/abs/2612.00862">LegoReview</a></h3>
-        <p>LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.</p>
+        <p>Extracts verification from 556k merged pull requests to build 168k code-review tasks, 60k verified trajectories, and the LegoReview-35B-A3B reviewer model.</p>
         <div class="home-resources" aria-label="LegoReview resources">
           <a href="https://intellegox.net/blog/legoreview/">Overview</a>
           <a href="https://arxiv.org/abs/2612.00862">Paper</a>
@@ -691,7 +734,7 @@ redirect_from:
         </div>
       </article>
       <article class="home-project">
-        <p class="home-project-kind">Data &amp; environments</p>
+        <p class="home-project-kind">Data &amp; environments · Open-source</p>
         <h3><a href="https://intellegox.net/blog/legoflow/">LegoFlow</a></h3>
         <p>An agent-orchestrated framework for building verified coding tasks and training trajectories, from repository discovery to evaluation.</p>
         <div class="home-resources" aria-label="LegoFlow resources">
@@ -701,7 +744,7 @@ redirect_from:
         </div>
       </article>
       <article class="home-project">
-        <p class="home-project-kind">Training infrastructure</p>
+        <p class="home-project-kind">Training infrastructure · Open-source</p>
         <h3><a href="https://intellegox.net/blog/lego-rl/">LEGO-RL</a></h3>
         <p>Reinforcement learning inside unmodified coding-agent harnesses, preserving generation-time tokens and MoE routing for faithful training.</p>
         <div class="home-resources" aria-label="LEGO-RL resources">
@@ -711,7 +754,7 @@ redirect_from:
         </div>
       </article>
       <article class="home-project">
-        <p class="home-project-kind">Human-agent interaction</p>
+        <p class="home-project-kind">Human-agent interaction · 141 tasks</p>
         <h3><a href="https://uxinteract.intellegox.net/">UXInteract</a></h3>
         <p>UXInteract uses 141 executable coding tasks to assess how well agents solve problems and adapt to user feedback across turns.</p>
         <div class="home-resources" aria-label="UXInteract resources">
@@ -720,7 +763,7 @@ redirect_from:
         </div>
       </article>
       <article class="home-project">
-        <p class="home-project-kind">Coding agents</p>
+        <p class="home-project-kind">Coding agents · 8B / 32B models</p>
         <h3><a href="https://arxiv.org/abs/2601.01426">SWE-Lego</a></h3>
         <p>A supervised fine-tuning recipe for software issue resolution, combining verified data, error masking, and curriculum learning.</p>
         <div class="home-resources" aria-label="SWE-Lego resources">
@@ -734,14 +777,15 @@ redirect_from:
   </section>
 
   <section class="home-section" id="all-publications" aria-labelledby="all-publications-heading">
-    <div class="home-section-heading" id="publications"><h2 id="all-publications-heading"><span id="publications-2022">All publications</span> <span class="home-count">since 2022</span></h2></div>
-    <p class="home-section-description">Browse by topic. Each paper includes its full author list and a Chinese summary under “Authors &amp; 中文摘要”. Research essays on each theme: <a href="{{ '/research/agentic-intelligence/' | relative_url }}">agentic intelligence</a> and <a href="{{ '/research/efficient-ml-ai-infrastructure/' | relative_url }}">efficient ML and AI infrastructure</a>.</p>
+    <div class="home-section-heading" id="publications"><h2 id="all-publications-heading"><span id="publications-2022">All publications</span> <span class="home-count">{{ site.data.homepage.publications.size }} papers since 2022</span></h2></div>
+    <p class="home-section-description">Grouped by theme with core works shown first; expand each group for the full list. Each paper includes its full author list and a Chinese summary under “Authors &amp; 中文摘要”.</p>
     {% for group in site.data.homepage.groups %}
       {% assign papers = site.data.homepage.publications | where: "group", group.id %}
-      <details class="home-publication-group">
-        <summary>{{ group.title | escape }} <span class="home-count">{{ papers.size }} papers</span></summary>
+      {% assign remaining = papers.size | minus: 5 %}
+      <div class="home-pub-group">
+        <h3 class="home-pub-group-heading">{{ group.title | escape }} <span class="home-count">{{ papers.size }} papers</span></h3>
         <ol class="home-paper-list">
-          {% for paper in papers %}
+          {% for paper in papers limit: 5 %}
             <li class="home-paper">
               <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
               <p class="home-paper-meta">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.award %} · <a class="home-award" href="{{ paper.award_url }}">Outstanding Paper Award</a>{% endif %}</p>
@@ -764,14 +808,43 @@ redirect_from:
             </li>
           {% endfor %}
         </ol>
-      </details>
+        {% if remaining > 0 %}
+          <details class="home-publication-group">
+            <summary>Show all {{ papers.size }} {{ group.title | escape }} papers <span class="home-count">(+{{ remaining }} more)</span></summary>
+            <ol class="home-paper-list">
+              {% for paper in papers offset: 5 %}
+                <li class="home-paper">
+                  <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+                  <p class="home-paper-meta">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.award %} · <a class="home-award" href="{{ paper.award_url }}">Outstanding Paper Award</a>{% endif %}</p>
+                  <p class="home-paper-authors">{{ paper.short_authors | escape | replace: 'Chaofan Tao', '<strong>Chaofan Tao</strong>' }}</p>
+                  <p class="home-paper-takeaway">{{ paper.abstract_en | escape }}</p>
+                  <div class="home-resources" aria-label="Resources for {{ paper.title | escape }}">
+                    <a href="{{ paper.url | escape }}">Paper</a>
+                    {% if paper.code %}<a href="{{ paper.code | escape }}">Code</a>{% endif %}
+                    {% if paper.repository %}<a href="{{ paper.repository | escape }}">GitHub</a>{% endif %}
+                    {% if paper.slides %}<a href="{{ paper.slides | escape }}">Slides</a>{% endif %}
+                    {% if paper.data %}<a href="{{ paper.data | escape }}">Data</a>{% endif %}
+                    {% for resource in paper.resources %}<a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>{% endfor %}
+                    {% if paper.demo %}<a href="{{ paper.demo | escape }}">Demo</a>{% endif %}
+                  </div>
+                  <details class="home-paper-details">
+                    <summary>Authors &amp; <span lang="zh">中文摘要</span></summary>
+                    <p>{{ paper.authors | escape | replace: 'Chaofan Tao', '<strong>Chaofan Tao</strong>' }}</p>
+                    <p lang="zh">{{ paper.abstract_zh | escape }}</p>
+                  </details>
+                </li>
+              {% endfor %}
+            </ol>
+          </details>
+        {% endif %}
+      </div>
     {% endfor %}
   </section>
 
   <section class="home-section home-contact" id="contact" aria-labelledby="hiring-and-collaboration">
     <h2 id="hiring-and-collaboration">Let's connect</h2>
-    <p>I welcome <strong>research/engineering interns</strong> and <strong>collaborators</strong> interested in coding agents, agentic data, and efficient training and inference.</p>
-    <p>Whether you have a concrete project or an early idea, I'd love to hear from you. A short introduction and a link to something you've worked on are plenty.</p>
+    <p>Always glad to connect with researchers, engineers, and builders working on <strong>coding agents</strong>, <strong>agentic data &amp; RL</strong>, and <strong>efficient AI infrastructure</strong>—whether for research collaboration, technical discussion, or exchanging notes on hard open problems.</p>
+    <p>I also welcome strong <strong>research and engineering interns</strong>. A brief introduction and 1–2 links to your best work are plenty.</p>
     <div class="home-actions">
       <a class="home-button home-primary" href="mailto:tcftrees@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
     </div>

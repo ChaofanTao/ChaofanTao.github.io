@@ -1,17 +1,6 @@
 {
   "publications": [
     {
-      "title": "REAgent: Requirement-Driven LLM Agents for Software Issue Resolution",
-      "authors": "Shiqi Kuang, Zhao Tian, Kaiwei Lin, Chaofan Tao, Shaowei Wang, Haoli Bai, Lifeng Shang, Junjie Chen",
-      "short_authors": "Shiqi Kuang, Zhao Tian, …, Chaofan Tao, …",
-      "year": 2027,
-      "venue": "ICSE",
-      "url": "https://arxiv.org/abs/2604.06861",
-      "group": "agentic",
-      "abstract_en": "REAgent turns issue descriptions into structured, information-rich requirements, detects and iteratively refines low-quality requirements, and uses the refined specifications to guide more accurate software patches.",
-      "abstract_zh": "REAgent 先把问题描述整理成明确的需求，找出遗漏和含糊之处，再逐步补全，用来指导代码修复。研究关注的是：需求是否清楚，会怎样影响补丁质量。"
-    },
-    {
       "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
       "authors": "Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King",
       "short_authors": "Conghao Xiong, Chaofan Tao, Jierun Chen, et al.",
@@ -75,72 +64,6 @@
       ]
     },
     {
-      "title": "CktFormalizer: Autoformalization of Natural Language into Circuit Representations",
-      "authors": "Jing Xiong, Qi Han, Chenchen Ding, He Xiao, Chaofan Tao, Zunhai Su, Qingyao Yang, Xiachong Feng, Kailai Yang, Ngai Wong",
-      "short_authors": "Jing Xiong, Qi Han, …, Chaofan Tao, …",
-      "year": 2027,
-      "venue": "ICLR",
-      "url": "https://arxiv.org/abs/2605.07782",
-      "group": "agentic",
-      "abstract_en": "CktFormalizer pairs CktLean, a Lean-embedded typed hardware infrastructure with a persistent REPL, with an agentic loop for hardware generation, repair, PPA optimization, and kernel-checked equivalence proofs.",
-      "abstract_zh": "CktFormalizer 在 Lean 中构建了带类型检查与持久 REPL 反馈的硬件基础设施 CktLean，将自然语言需求形式化为可编译至 SystemVerilog 的电路表示，并在智能体循环中结合编译诊断、证明状态、仿真与 PPA 反馈完成硬件生成、修复、优化与等价性证明。",
-      "takeaway": "Typed Lean hardware representations and REPL proof feedback turn compiler, simulation, and PPA diagnostics into actionable signals for circuit-design agents.",
-      "code": "https://github.com/menik1126/NL2Chip",
-      "resources": [
-        {
-          "label": "Project",
-          "url": "https://ckt-formalizer.github.io/"
-        }
-      ]
-    },
-    {
-      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-      "authors": "Hui Shen, Zhihan Liu, Xingzhi Li, Sihan Xu, Yifei Zuo, Wenhao Chai, Jisen Li, Zhuoran Yin, Changyi Yang, Chenyang Zhao, Wenjie Qu, Xianbang Wang, Xuesong Ye, Yunta Hsieh, Jiaxuan Luo, Zhuhan Bao, Zhengshen He, Yunge Wen, Jianing Ma, Guobin Zhang, Xin Wang, Zhongwei Wan, Hangrui Cao, Yuqing Jian, Shatong Zhu, Yifeng Liu, Xueshen Liu, Minkyoung Cho, Boyuan Zheng, Hei Ting (Una) Chan, Zesen Zhao, Jingxuan Zhang, Hengyuan Zhang, Zunhai Su, Jing Xiong, Chaofan Tao, Ziheng Zhang, Kejing Xia, Xing Wei, Yuchen Jiang, Rui Hu, Xutao Ma, Zhen Qi, Zhen Zhang, Ping Zhang, Yichi Chen, Simo Zhang, Mengyao Wen, Xin Xu, Jiawei Lu, Yifan Zhang, Deyang Luorong, Ziyu Liu, Jirong Yang, Ruoke Zhang, Chenwei Wu, Minchen Luo, Yuanshuo Lu, Xiaoyin Qu, Qiao Xiao, Xinyuan Dai, Sangyu Pan, Muhammad Khaquan, Haizhong Zheng, Rui Sun, Zhongzhu Zhou, Yuwei Fang, Tianfu Fu, Kai Zhang, Ngai Wong, Mi Zhang, Zhaoran Wang",
-      "short_authors": "Hui Shen, Zhihan Liu, …, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "arXiv",
-      "url": "https://arxiv.org/abs/2611.39516",
-      "group": "agentic",
-      "abstract_en": "GameSWE evaluates 150 repair and implementation tasks across 12 games. Tests run inside the game or its server with the required mods installed, exposing failures that local checks miss.",
-      "abstract_zh": "GameSWE 从 12 款游戏的开源模组中构建了 150 个修复和开发任务。评测将提交的代码和依赖模组一起加载到真实游戏或服务器中，检查功能是否生效、已有行为是否保持。许多本地检查通过的修改在实际运行时仍会失败。",
-      "takeaway": "GameSWE tests changes to game mods inside the running game, where success depends on the host, its events and other mods."
-    },
-    {
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "authors": "Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, Nan Zheng, Hangxiang Chen, Shengyang Tao, Deyang Luorong, Yifeng Liu, Jingxuan Zhang, Chaofan Tao, Yuren Wang, Jiaqi Mo, Rui Hu, Xing Wei, Xiaofeng Liu, Xin Xu, Han Wu, Mengyao Wen, Guobin Zhang, Shatong Zhu, Hei Ting Una Chan, Sicheng Chen, Kai Zhang, Mengkang Hu, Zhongwei Wan, Xin Wang, Chuanyang Zheng, Ziheng Zhang, Hengyuan Zhang, Zunhai Su, Kanzhi Cheng, Dehan Kong, Yian Wang, Hanrong Zhang, Jiawei Lu, Yifan Zhang, Junnan Li, Changyi Yang, Jintao Qu, Wenyao Gao, Jiaxuan Luo, Jiaxin Deng, Yuhao Chen, Xuesong Ye, Jingwen Gu, Yichi Zhang, Qun Lou, Shen Yan, Ben Athiwaratkun, Qiushi Sun, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong",
-      "short_authors": "Hui Shen, Yunta Hsieh, …, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "NeurIPS",
-      "url": "https://arxiv.org/abs/2611.34232",
-      "group": "agentic",
-      "abstract_en": "OS-Omni evaluates computer use across Windows, Ubuntu, macOS, iOS, Android and the web. Its first 300 tasks include 12 workflows that cross devices. Executable checks inspect the final application state.",
-      "abstract_zh": "OS-Omni 在桌面、移动端和网页环境中评测智能体完成长流程任务的能力。首版共 300 个任务，其中 12 个需要在电脑与安卓手机之间协作。评测通过程序检查应用的最终状态，例如日历或账户中的更改是否真正保存。",
-      "takeaway": "OS-Omni checks whether an agent leaves applications in the requested state after a long workflow, including tasks that span a desktop and a phone.",
-      "code": "https://github.com/OS-Copilot/OS-Omni",
-      "resources": [
-        {
-          "label": "Project",
-          "url": "https://os-copilot.github.io/OS-Omni-Home/"
-        },
-        {
-          "label": "VM resources",
-          "url": "https://huggingface.co/datasets/Cloudriver/OS-Omni-VM"
-        }
-      ]
-    },
-    {
-      "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
-      "authors": "Chaohang Wen, Zhao Tian, Shiqi Kuang, Chaofan Tao, Shaowei Wang, Xiaohui Li, Haoli Bai, Lifeng Shang, Junjie Chen",
-      "short_authors": "Chaohang Wen, Zhao Tian, Shiqi Kuang, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "arXiv",
-      "url": "https://arxiv.org/abs/2612.05192",
-      "group": "agentic",
-      "abstract_en": "Test-Centric Code Generation combines unit and property-based tests, checks their syntax and cross-validates them by execution. The surviving tests guide requirement interpretation, verification and repair.",
-      "abstract_zh": "该方法结合单元测试和基于性质的测试，覆盖更多程序行为，再通过语法检查和交叉执行筛选可靠测试。模型在理解需求、验证代码和修复错误时都使用这些测试。研究在三个模型和六个基准上评估了这一方法。",
-      "takeaway": "Combining unit and property-based tests gives coding agents feedback they can use to interpret requirements, check solutions and repair faults."
-    },
-    {
       "title": "SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving",
       "authors": "Chaofan Tao, Jierun Chen, Yuxin Jiang, Kaiqi Kou, Shaowei Wang, Ruoyu Wang, Xiaohui Li, Sidi Yang, Yiming Du, Jianbo Dai, Zhiming Mao, Xinyu Wang, Lifeng Shang, Haoli Bai",
       "short_authors": "Chaofan Tao, Jierun Chen, Yuxin Jiang, et al.",
@@ -169,30 +92,34 @@
       "data": "https://huggingface.co/collections/Lego-X/lego-rl"
     },
     {
-      "title": "SWE-Review: Closing the Loop on Issue Resolution with Agentic Code Review",
-      "authors": "Ruoyu Wang, Jierun Chen, Shaowei Wang, Chaofan Tao, Sidi Yang, Yuxin Jiang, Kim-Hui Yap, Lifeng Shang, Xiaohui Li, Haoli Bai",
-      "short_authors": "Ruoyu Wang, Jierun Chen, …, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "arXiv",
-      "url": "https://arxiv.org/abs/2607.06065",
+      "title": "CktFormalizer: Autoformalization of Natural Language into Circuit Representations",
+      "authors": "Jing Xiong, Qi Han, Chenchen Ding, He Xiao, Chaofan Tao, Zunhai Su, Qingyao Yang, Xiachong Feng, Kailai Yang, Ngai Wong",
+      "short_authors": "Jing Xiong, Qi Han, …, Chaofan Tao, …",
+      "year": 2027,
+      "venue": "ICLR",
+      "url": "https://arxiv.org/abs/2605.07782",
       "group": "agentic",
-      "abstract_en": "SWE-Review turns one-shot patch generation into a generate-review-revise loop: a reviewer agent explores the repository, traces the root cause on its own, decides whether to accept the PR, and returns structured feedback; review trajectories also transfer to issue resolution and make test-time scaling cheaper.",
-      "abstract_zh": "SWE-Review 让审查智能体独立查阅仓库、分析问题，再评价补丁并给出修改建议。研究同时检查审查判断是否准确，以及反馈能否帮助后续修复。",
-      "code": "https://github.com/LegoX/SWE-Review",
-      "data": "https://huggingface.co/collections/Lego-X/swe-review"
+      "abstract_en": "CktFormalizer pairs CktLean, a Lean-embedded typed hardware infrastructure with a persistent REPL, with an agentic loop for hardware generation, repair, PPA optimization, and kernel-checked equivalence proofs.",
+      "abstract_zh": "CktFormalizer 在 Lean 中构建了带类型检查与持久 REPL 反馈的硬件基础设施 CktLean，将自然语言需求形式化为可编译至 SystemVerilog 的电路表示，并在智能体循环中结合编译诊断、证明状态、仿真与 PPA 反馈完成硬件生成、修复、优化与等价性证明。",
+      "takeaway": "Typed Lean hardware representations and REPL proof feedback turn compiler, simulation, and PPA diagnostics into actionable signals for circuit-design agents.",
+      "code": "https://github.com/menik1126/NL2Chip",
+      "resources": [
+        {
+          "label": "Project",
+          "url": "https://ckt-formalizer.github.io/"
+        }
+      ]
     },
     {
-      "title": "What Makes Interaction Trajectories Effective for Training Terminal Agents?",
-      "authors": "Sidi Yang, Chaofan Tao, Jierun Chen, Tiezheng Yu, Ruoyu Wang, Yuxin Jiang, Yiming Du, Wendong Xu, Jing Xiong, Taiqiang Wu, Lifeng Shang, Xiaohui Li, Ngai Wong, Haoli Bai",
-      "short_authors": "Sidi Yang, Chaofan Tao, Jierun Chen, et al.",
-      "year": 2026,
-      "venue": "arXiv",
-      "url": "https://arxiv.org/abs/2606.03461",
+      "title": "REAgent: Requirement-Driven LLM Agents for Software Issue Resolution",
+      "authors": "Shiqi Kuang, Zhao Tian, Kaiwei Lin, Chaofan Tao, Shaowei Wang, Haoli Bai, Lifeng Shang, Junjie Chen",
+      "short_authors": "Shiqi Kuang, Zhao Tian, …, Chaofan Tao, …",
+      "year": 2027,
+      "venue": "ICSE",
+      "url": "https://arxiv.org/abs/2604.06861",
       "group": "agentic",
-      "abstract_en": "Using executable Terminal-Lego tasks, the study finds that teacher task performance does not predict student improvement across the combinations tested. Traces that expose inspection, action and verification transfer better.",
-      "abstract_zh": "Terminal-Lego 把真实问题转成可运行、可检查的终端任务。实验发现，解题更强的教师未必教得更好；明确展示查看信息、行动和验证过程的记录，更有利于学生迁移到新任务。",
-      "code": "https://github.com/LegoX/Terminal-Lego",
-      "data": "https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k"
+      "abstract_en": "REAgent turns issue descriptions into structured, information-rich requirements, detects and iteratively refines low-quality requirements, and uses the refined specifications to guide more accurate software patches.",
+      "abstract_zh": "REAgent 先把问题描述整理成明确的需求，找出遗漏和含糊之处，再逐步补全，用来指导代码修复。研究关注的是：需求是否清楚，会怎样影响补丁质量。"
     },
     {
       "title": "SwingArena: Competitive Programming Arena for Long-context GitHub Issue Solving",
@@ -220,18 +147,6 @@
       "data": "https://huggingface.co/datasets/Cie1/MMSearch-Plus"
     },
     {
-      "title": "OVD: On-policy Verbal Distillation",
-      "authors": "Jing Xiong, Hui Shen, Shansan Gong, Yuxin Cheng, Jianghan Shen, Chaofan Tao, Haochen Tan, Haoli Bai, Lifeng Shang, Ngai Wong",
-      "short_authors": "Jing Xiong, Hui Shen, …, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "arXiv",
-      "url": "https://arxiv.org/abs/2601.21968",
-      "group": "agentic",
-      "abstract_en": "OVD uses verbal scores from a black-box teacher to rank student-generated partial trajectories, retain better portions and replace weaker continuations, studying the approach on web question answering and mathematical reasoning.",
-      "abstract_zh": "OVD 不要求教师提供每个 token 的概率，而是用教师的文本评分评价学生生成的片段，保留较好的部分、替换较差的后续内容。它在网页问答与数学实验中研究这种反馈能否帮助学生学习。",
-      "code": "https://github.com/menik1126/OVD-code"
-    },
-    {
       "title": "From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation",
       "authors": "Yuxin Jiang, Yufei Wang, Qiyuan Zhang, Xingshan Zeng, Liangyou Li, Jierun Chen, Chaofan Tao, Haoli Bai, Lifeng Shang",
       "short_authors": "Yuxin Jiang, Yufei Wang, …, Chaofan Tao, …",
@@ -242,6 +157,91 @@
       "abstract_en": "RLVRR turns single verifiable end rewards into ordered reference-derived reward chains (content + style) to make RL for open-ended generation more efficient and less prone to reward hacking.",
       "abstract_zh": "RLVRR 从优质参考答案中提取内容和风格要求，构成一组更细的奖励。它研究如何把强化学习用于没有唯一标准答案的生成任务，同时保留探索和表达多样性。",
       "code": "https://github.com/YJiangcm/RLVRR"
+    },
+    {
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "authors": "Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, Nan Zheng, Hangxiang Chen, Shengyang Tao, Deyang Luorong, Yifeng Liu, Jingxuan Zhang, Chaofan Tao, Yuren Wang, Jiaqi Mo, Rui Hu, Xing Wei, Xiaofeng Liu, Xin Xu, Han Wu, Mengyao Wen, Guobin Zhang, Shatong Zhu, Hei Ting Una Chan, Sicheng Chen, Kai Zhang, Mengkang Hu, Zhongwei Wan, Xin Wang, Chuanyang Zheng, Ziheng Zhang, Hengyuan Zhang, Zunhai Su, Kanzhi Cheng, Dehan Kong, Yian Wang, Hanrong Zhang, Jiawei Lu, Yifan Zhang, Junnan Li, Changyi Yang, Jintao Qu, Wenyao Gao, Jiaxuan Luo, Jiaxin Deng, Yuhao Chen, Xuesong Ye, Jingwen Gu, Yichi Zhang, Qun Lou, Shen Yan, Ben Athiwaratkun, Qiushi Sun, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong",
+      "short_authors": "Hui Shen, Yunta Hsieh, …, Chaofan Tao, …",
+      "year": 2026,
+      "venue": "NeurIPS",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "group": "agentic",
+      "abstract_en": "OS-Omni evaluates computer use across Windows, Ubuntu, macOS, iOS, Android and the web. Its first 300 tasks include 12 workflows that cross devices. Executable checks inspect the final application state.",
+      "abstract_zh": "OS-Omni 在桌面、移动端和网页环境中评测智能体完成长流程任务的能力。首版共 300 个任务，其中 12 个需要在电脑与安卓手机之间协作。评测通过程序检查应用的最终状态，例如日历或账户中的更改是否真正保存。",
+      "takeaway": "OS-Omni checks whether an agent leaves applications in the requested state after a long workflow, including tasks that span a desktop and a phone.",
+      "code": "https://github.com/OS-Copilot/OS-Omni",
+      "resources": [
+        {
+          "label": "Project",
+          "url": "https://os-copilot.github.io/OS-Omni-Home/"
+        },
+        {
+          "label": "VM resources",
+          "url": "https://huggingface.co/datasets/Cloudriver/OS-Omni-VM"
+        }
+      ]
+    },
+    {
+      "title": "SWE-Review: Closing the Loop on Issue Resolution with Agentic Code Review",
+      "authors": "Ruoyu Wang, Jierun Chen, Shaowei Wang, Chaofan Tao, Sidi Yang, Yuxin Jiang, Kim-Hui Yap, Lifeng Shang, Xiaohui Li, Haoli Bai",
+      "short_authors": "Ruoyu Wang, Jierun Chen, …, Chaofan Tao, …",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2607.06065",
+      "group": "agentic",
+      "abstract_en": "SWE-Review turns one-shot patch generation into a generate-review-revise loop: a reviewer agent explores the repository, traces the root cause on its own, decides whether to accept the PR, and returns structured feedback; review trajectories also transfer to issue resolution and make test-time scaling cheaper.",
+      "abstract_zh": "SWE-Review 让审查智能体独立查阅仓库、分析问题，再评价补丁并给出修改建议。研究同时检查审查判断是否准确，以及反馈能否帮助后续修复。",
+      "code": "https://github.com/LegoX/SWE-Review",
+      "data": "https://huggingface.co/collections/Lego-X/swe-review"
+    },
+    {
+      "title": "What Makes Interaction Trajectories Effective for Training Terminal Agents?",
+      "authors": "Sidi Yang, Chaofan Tao, Jierun Chen, Tiezheng Yu, Ruoyu Wang, Yuxin Jiang, Yiming Du, Wendong Xu, Jing Xiong, Taiqiang Wu, Lifeng Shang, Xiaohui Li, Ngai Wong, Haoli Bai",
+      "short_authors": "Sidi Yang, Chaofan Tao, Jierun Chen, et al.",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2606.03461",
+      "group": "agentic",
+      "abstract_en": "Using executable Terminal-Lego tasks, the study finds that teacher task performance does not predict student improvement across the combinations tested. Traces that expose inspection, action and verification transfer better.",
+      "abstract_zh": "Terminal-Lego 把真实问题转成可运行、可检查的终端任务。实验发现，解题更强的教师未必教得更好；明确展示查看信息、行动和验证过程的记录，更有利于学生迁移到新任务。",
+      "code": "https://github.com/LegoX/Terminal-Lego",
+      "data": "https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k"
+    },
+    {
+      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+      "authors": "Hui Shen, Zhihan Liu, Xingzhi Li, Sihan Xu, Yifei Zuo, Wenhao Chai, Jisen Li, Zhuoran Yin, Changyi Yang, Chenyang Zhao, Wenjie Qu, Xianbang Wang, Xuesong Ye, Yunta Hsieh, Jiaxuan Luo, Zhuhan Bao, Zhengshen He, Yunge Wen, Jianing Ma, Guobin Zhang, Xin Wang, Zhongwei Wan, Hangrui Cao, Yuqing Jian, Shatong Zhu, Yifeng Liu, Xueshen Liu, Minkyoung Cho, Boyuan Zheng, Hei Ting (Una) Chan, Zesen Zhao, Jingxuan Zhang, Hengyuan Zhang, Zunhai Su, Jing Xiong, Chaofan Tao, Ziheng Zhang, Kejing Xia, Xing Wei, Yuchen Jiang, Rui Hu, Xutao Ma, Zhen Qi, Zhen Zhang, Ping Zhang, Yichi Chen, Simo Zhang, Mengyao Wen, Xin Xu, Jiawei Lu, Yifan Zhang, Deyang Luorong, Ziyu Liu, Jirong Yang, Ruoke Zhang, Chenwei Wu, Minchen Luo, Yuanshuo Lu, Xiaoyin Qu, Qiao Xiao, Xinyuan Dai, Sangyu Pan, Muhammad Khaquan, Haizhong Zheng, Rui Sun, Zhongzhu Zhou, Yuwei Fang, Tianfu Fu, Kai Zhang, Ngai Wong, Mi Zhang, Zhaoran Wang",
+      "short_authors": "Hui Shen, Zhihan Liu, …, Chaofan Tao, …",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2611.39516",
+      "group": "agentic",
+      "abstract_en": "GameSWE evaluates 150 repair and implementation tasks across 12 games. Tests run inside the game or its server with the required mods installed, exposing failures that local checks miss.",
+      "abstract_zh": "GameSWE 从 12 款游戏的开源模组中构建了 150 个修复和开发任务。评测将提交的代码和依赖模组一起加载到真实游戏或服务器中，检查功能是否生效、已有行为是否保持。许多本地检查通过的修改在实际运行时仍会失败。",
+      "takeaway": "GameSWE tests changes to game mods inside the running game, where success depends on the host, its events and other mods."
+    },
+    {
+      "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
+      "authors": "Chaohang Wen, Zhao Tian, Shiqi Kuang, Chaofan Tao, Shaowei Wang, Xiaohui Li, Haoli Bai, Lifeng Shang, Junjie Chen",
+      "short_authors": "Chaohang Wen, Zhao Tian, Shiqi Kuang, Chaofan Tao, …",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05192",
+      "group": "agentic",
+      "abstract_en": "Test-Centric Code Generation combines unit and property-based tests, checks their syntax and cross-validates them by execution. The surviving tests guide requirement interpretation, verification and repair.",
+      "abstract_zh": "该方法结合单元测试和基于性质的测试，覆盖更多程序行为，再通过语法检查和交叉执行筛选可靠测试。模型在理解需求、验证代码和修复错误时都使用这些测试。研究在三个模型和六个基准上评估了这一方法。",
+      "takeaway": "Combining unit and property-based tests gives coding agents feedback they can use to interpret requirements, check solutions and repair faults."
+    },
+    {
+      "title": "OVD: On-policy Verbal Distillation",
+      "authors": "Jing Xiong, Hui Shen, Shansan Gong, Yuxin Cheng, Jianghan Shen, Chaofan Tao, Haochen Tan, Haoli Bai, Lifeng Shang, Ngai Wong",
+      "short_authors": "Jing Xiong, Hui Shen, …, Chaofan Tao, …",
+      "year": 2026,
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2601.21968",
+      "group": "agentic",
+      "abstract_en": "OVD uses verbal scores from a black-box teacher to rank student-generated partial trajectories, retain better portions and replace weaker continuations, studying the approach on web question answering and mathematical reasoning.",
+      "abstract_zh": "OVD 不要求教师提供每个 token 的概率，而是用教师的文本评分评价学生生成的片段，保留较好的部分、替换较差的后续内容。它在网页问答与数学实验中研究这种反馈能否帮助学生学习。",
+      "code": "https://github.com/menik1126/OVD-code"
     },
     {
       "title": "PhyX: Does Your Model Have the \"Wits\" for Physical Reasoning?",
@@ -255,29 +255,6 @@
       "abstract_zh": "PhyX 用约 3000 道多模态题考察物理推理，覆盖六个物理领域。它要求模型结合图像、知识与实际约束，并分析模型依赖公式记忆或表面线索时会出现哪些错误。",
       "code": "https://github.com/killthefullmoon/PhyX",
       "data": "https://huggingface.co/datasets/Cloudriver/PhyX"
-    },
-    {
-      "title": "RoboCodeX: Multimodal Code Generation for Robotic Behavior Synthesis",
-      "authors": "Yao Mu, Junting Chen, Qinglong Zhang, Shoufa Chen, Qiaojun Yu, Chongjian Ge, Runjian Chen, Zhixuan Liang, Mengkang Hu, Chaofan Tao, Peize Sun, Haibao Yu, Chao Yang, Wenqi Shao, Wenhai Wang, Jifeng Dai, Yu Qiao, Mingyu Ding, Ping Luo",
-      "short_authors": "Yao Mu, Junting Chen, …, Chaofan Tao, …",
-      "year": 2024,
-      "venue": "ICML",
-      "url": "https://arxiv.org/abs/2402.16117",
-      "group": "agentic",
-      "abstract_en": "RoboCodeX is a tree-structured multimodal code generation framework that decomposes high-level instructions into object-centric manipulation units with affordance and safety constraints, generalizing across robot platforms and reaching state-of-the-art results on manipulation and navigation tasks in simulation and on real robots.",
-      "abstract_zh": "RoboCodeX 把高层指令拆成针对具体物体的操作，考虑物体如何抓取、移动及相关安全约束，再生成控制代码。研究通过仿真和真实机器人实验检查这种做法的效果与迁移能力。"
-    },
-    {
-      "title": "Autoregressive Models in Vision: A Survey",
-      "authors": "Jing Xiong, Gongye Liu, Lun Huang, Chengyue Wu, Taiqiang Wu, Yao Mu, Yuan Yao, Hui Shen, Zhongwei Wan, Jinfa Huang, Chaofan Tao, Shen Yan, Huaxiu Yao, Lingpeng Kong, Hongxia Yang, Mi Zhang, Guillermo Sapiro, Jiebo Luo, Ping Luo, Ngai Wong",
-      "short_authors": "Jing Xiong, Gongye Liu, …, Chaofan Tao, …",
-      "year": 2025,
-      "venue": "TMLR",
-      "url": "https://arxiv.org/abs/2411.05902",
-      "group": "agentic",
-      "abstract_en": "A comprehensive survey of visual autoregressive modeling, covering representation strategies and applications across image, video, 3D, and multimodal generation, plus open challenges.",
-      "abstract_zh": "这篇综述梳理视觉自回归模型如何表示和生成图像、视频、三维及多模态内容，比较像素、token 和多尺度方法，并讨论它们与其他生成模型的联系及开放问题。",
-      "repository": "https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey"
     },
     {
       "title": "SRPO: Enhancing Multimodal LLM Reasoning via Reflection-Aware Reinforcement Learning",
@@ -305,6 +282,29 @@
       "repository": "https://github.com/JierunChen/SFT-RL-SynergyDilemma"
     },
     {
+      "title": "Autoregressive Models in Vision: A Survey",
+      "authors": "Jing Xiong, Gongye Liu, Lun Huang, Chengyue Wu, Taiqiang Wu, Yao Mu, Yuan Yao, Hui Shen, Zhongwei Wan, Jinfa Huang, Chaofan Tao, Shen Yan, Huaxiu Yao, Lingpeng Kong, Hongxia Yang, Mi Zhang, Guillermo Sapiro, Jiebo Luo, Ping Luo, Ngai Wong",
+      "short_authors": "Jing Xiong, Gongye Liu, …, Chaofan Tao, …",
+      "year": 2025,
+      "venue": "TMLR",
+      "url": "https://arxiv.org/abs/2411.05902",
+      "group": "agentic",
+      "abstract_en": "A comprehensive survey of visual autoregressive modeling, covering representation strategies and applications across image, video, 3D, and multimodal generation, plus open challenges.",
+      "abstract_zh": "这篇综述梳理视觉自回归模型如何表示和生成图像、视频、三维及多模态内容，比较像素、token 和多尺度方法，并讨论它们与其他生成模型的联系及开放问题。",
+      "repository": "https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey"
+    },
+    {
+      "title": "RoboCodeX: Multimodal Code Generation for Robotic Behavior Synthesis",
+      "authors": "Yao Mu, Junting Chen, Qinglong Zhang, Shoufa Chen, Qiaojun Yu, Chongjian Ge, Runjian Chen, Zhixuan Liang, Mengkang Hu, Chaofan Tao, Peize Sun, Haibao Yu, Chao Yang, Wenqi Shao, Wenhai Wang, Jifeng Dai, Yu Qiao, Mingyu Ding, Ping Luo",
+      "short_authors": "Yao Mu, Junting Chen, …, Chaofan Tao, …",
+      "year": 2024,
+      "venue": "ICML",
+      "url": "https://arxiv.org/abs/2402.16117",
+      "group": "agentic",
+      "abstract_en": "RoboCodeX is a tree-structured multimodal code generation framework that decomposes high-level instructions into object-centric manipulation units with affordance and safety constraints, generalizing across robot platforms and reaching state-of-the-art results on manipulation and navigation tasks in simulation and on real robots.",
+      "abstract_zh": "RoboCodeX 把高层指令拆成针对具体物体的操作，考虑物体如何抓取、移动及相关安全约束，再生成控制代码。研究通过仿真和真实机器人实验检查这种做法的效果与迁移能力。"
+    },
+    {
       "title": "NAVERO: Unlocking Fine-Grained Semantics for Video-Language Compositionality",
       "authors": "Chaofan Tao, Gukyeong Kwon, Varad Gunjal, Hao Yang, Zhaowei Cai, Yonatan Dukler, Ashwin Swaminathan, R Manmatha, Colin Jon Taylor, Stefano Soatto",
       "short_authors": "Chaofan Tao, Gukyeong Kwon, Varad Gunjal, et al.",
@@ -316,16 +316,35 @@
       "abstract_zh": "NAVERO 检查视频语言模型能否分清物体、动作及其关系。它构造动作或关系不符的文本作为对照，并利用这些容易混淆的描述训练模型，改善细致理解与视频检索。"
     },
     {
-      "title": "Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models",
-      "authors": "Jing Xiong, Qi Han, Shansan Gong, Yunta Hsieh, Boyuan Zheng, Chengyue Wu, Chaofan Tao, Chenyang Zhao, Ngai Wong",
-      "short_authors": "Jing Xiong, Qi Han, …, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "EMNLP",
-      "url": "https://arxiv.org/abs/2606.10537",
+      "title": "Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies",
+      "authors": "Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong",
+      "short_authors": "Chaofan Tao, Qian Liu, Longxu Dou, et al.",
+      "year": 2024,
+      "venue": "NeurIPS",
+      "url": "https://arxiv.org/abs/2407.13623",
       "group": "efficient",
-      "abstract_en": "Prefilling-dLLM separates prefilling from decoding without training: it caches prefix KV representations by chunk, selects query-relevant chunks and tokens, and reuses the sparse cache to accelerate long-context diffusion language model inference.",
-      "abstract_zh": "Prefilling-dLLM 先分块缓存长提示的中间表示，再选择与当前问题相关的块和 token，在扩散解码中复用。它无需额外训练，主要减少每轮去噪对同一段前缀的重复计算。",
-      "code": "https://github.com/menik1126/Prefilling-dLLM"
+      "abstract_en": "The paper derives compute-optimal vocabulary scaling laws and shows larger models benefit from larger vocabularies, improving downstream accuracy at fixed FLOPs.",
+      "abstract_zh": "这项研究把词表大小与模型规模、数据量和算力一起考虑，估计不同预算下更合适的词表。实验表明，即使训练计算量相同，调整词表也能改善下游任务表现。",
+      "selected_order": 2,
+      "takeaway": "Compute-optimal vocabulary scaling connects tokenizer design with model size and training budgets.",
+      "code": "https://github.com/sail-sg/scaling-with-vocab",
+      "demo": "https://huggingface.co/spaces/sail/scaling-with-vocab-demo",
+      "slides": "https://nips.cc/media/neurips-2024/Slides/93395.pdf"
+    },
+    {
+      "title": "Compression of Generative Pre-trained Language Models via Quantization",
+      "authors": "Chaofan Tao, Lu Hou, Wei Zhang, Lifeng Shang, Xin Jiang, Qun Liu, Ping Luo, Ngai Wong",
+      "short_authors": "Chaofan Tao, Lu Hou, Wei Zhang, et al.",
+      "year": 2022,
+      "venue": "ACL",
+      "url": "https://arxiv.org/abs/2203.10705",
+      "group": "efficient",
+      "abstract_en": "It adapts quantization to generative PLMs (e.g. GPT-2, BART), addressing embedding homogenization with token-level contrastive distillation and module-wise dynamic scaling to achieve 13–14× compression at near full precision.",
+      "abstract_zh": "这项工作分析生成模型量化中的两个困难：低精度使词条表示过于相似，不同模块的权重分布又差异较大。它分别用 token 级对比蒸馏和动态量化范围改善这些问题。",
+      "selected_order": 3,
+      "takeaway": "Quantization methods that compress generative language models while preserving generation quality.",
+      "award": "ACL 2022 Outstanding Paper Award",
+      "award_url": "https://aclanthology.org/2022.acl-long.331/"
     },
     {
       "title": "ATTS: Asynchronous Test-Time Scaling via Conformal Prediction",
@@ -340,16 +359,28 @@
       "code": "https://github.com/menik1126/Asynchronous-Test-Time-Scaling"
     },
     {
-      "title": "UNCOMP: Can Matrix Entropy Uncover Sparsity? - A Compressor Design from an Uncertainty-Aware Perspective",
-      "authors": "Jing Xiong, Jianghan Shen, Fanghua Ye, Chaofan Tao, Zhongwei Wan, Jianqiao Lu, Xun Wu, Chuanyang Zheng, Zhijiang Guo, Min Yang, Lingpeng Kong, Ngai Wong",
-      "short_authors": "Jing Xiong, Jianghan Shen, …, Chaofan Tao, …",
-      "year": 2025,
+      "title": "Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models",
+      "authors": "Jing Xiong, Qi Han, Shansan Gong, Yunta Hsieh, Boyuan Zheng, Chengyue Wu, Chaofan Tao, Chenyang Zhao, Ngai Wong",
+      "short_authors": "Jing Xiong, Qi Han, …, Chaofan Tao, …",
+      "year": 2026,
       "venue": "EMNLP",
-      "url": "https://doi.org/10.48448/v1xq-f328",
+      "url": "https://arxiv.org/abs/2606.10537",
       "group": "efficient",
-      "abstract_en": "UNComp uses uncertainty (via truncated matrix entropy) to uncover KV-cache sparsity and perform adaptive compression for long-context inference, greatly shrinking cache while boosting throughput.",
-      "abstract_zh": "UNComp 用矩阵熵分析模型内部信息的分布，据此为不同部分安排不同程度的 KV 缓存压缩。研究也分析哪些注意力头和层与远距离信息检索有关。",
-      "code": "https://github.com/menik1126/UNComp"
+      "abstract_en": "Prefilling-dLLM separates prefilling from decoding without training: it caches prefix KV representations by chunk, selects query-relevant chunks and tokens, and reuses the sparse cache to accelerate long-context diffusion language model inference.",
+      "abstract_zh": "Prefilling-dLLM 先分块缓存长提示的中间表示，再选择与当前问题相关的块和 token，在扩散解码中复用。它无需额外训练，主要减少每轮去噪对同一段前缀的重复计算。",
+      "code": "https://github.com/menik1126/Prefilling-dLLM"
+    },
+    {
+      "title": "Dynamic Discriminative Operations for Efficient Long-Context Inference of Large Language Models",
+      "authors": "Zhongwei Wan, Xinjian Wu, Yu Zhang, Yi Xin, Chaofan Tao, Zhihong Zhu, Xin Wang, Siqi Luo, Jing Xiong, Longyue Wang, Mi Zhang",
+      "short_authors": "Zhongwei Wan, Xinjian Wu, …, Chaofan Tao, …",
+      "year": 2025,
+      "venue": "ICLR",
+      "url": "https://arxiv.org/abs/2406.13035",
+      "group": "efficient",
+      "abstract_en": "D2O dynamically compresses KV cache at layer and token levels with allocation and recall/merge compensation, saving memory and improving long-context throughput without fine-tuning.",
+      "abstract_zh": "D2O 根据不同层的注意力特点分配 KV 缓存预算，并通过相似度判断，对准备丢弃的信息进行召回或合并补偿。它无需微调，在节省显存的同时尽量保留长文本生成效果。",
+      "code": "https://github.com/AIoT-MLSys-Lab/D2O"
     },
     {
       "title": "Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation",
@@ -375,44 +406,16 @@
       "abstract_zh": "AnchorTP 研究多卡推理中的故障恢复。它通过独立进程保留可用 GPU 上的权重与 KV 缓存，重新分配计算，并规划数据搬运，缩短所研究故障场景下的服务恢复时间。"
     },
     {
-      "title": "Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies",
-      "authors": "Chaofan Tao, Qian Liu, Longxu Dou, Niklas Muennighoff, Zhongwei Wan, Ping Luo, Min Lin, Ngai Wong",
-      "short_authors": "Chaofan Tao, Qian Liu, Longxu Dou, et al.",
-      "year": 2024,
-      "venue": "NeurIPS",
-      "url": "https://arxiv.org/abs/2407.13623",
-      "group": "efficient",
-      "abstract_en": "The paper derives compute-optimal vocabulary scaling laws and shows larger models benefit from larger vocabularies, improving downstream accuracy at fixed FLOPs.",
-      "abstract_zh": "这项研究把词表大小与模型规模、数据量和算力一起考虑，估计不同预算下更合适的词表。实验表明，即使训练计算量相同，调整词表也能改善下游任务表现。",
-      "selected_order": 2,
-      "takeaway": "Compute-optimal vocabulary scaling connects tokenizer design with model size and training budgets.",
-      "code": "https://github.com/sail-sg/scaling-with-vocab",
-      "demo": "https://huggingface.co/spaces/sail/scaling-with-vocab-demo",
-      "slides": "https://nips.cc/media/neurips-2024/Slides/93395.pdf"
-    },
-    {
-      "title": "Dynamic Discriminative Operations for Efficient Long-Context Inference of Large Language Models",
-      "authors": "Zhongwei Wan, Xinjian Wu, Yu Zhang, Yi Xin, Chaofan Tao, Zhihong Zhu, Xin Wang, Siqi Luo, Jing Xiong, Longyue Wang, Mi Zhang",
-      "short_authors": "Zhongwei Wan, Xinjian Wu, …, Chaofan Tao, …",
+      "title": "UNCOMP: Can Matrix Entropy Uncover Sparsity? - A Compressor Design from an Uncertainty-Aware Perspective",
+      "authors": "Jing Xiong, Jianghan Shen, Fanghua Ye, Chaofan Tao, Zhongwei Wan, Jianqiao Lu, Xun Wu, Chuanyang Zheng, Zhijiang Guo, Min Yang, Lingpeng Kong, Ngai Wong",
+      "short_authors": "Jing Xiong, Jianghan Shen, …, Chaofan Tao, …",
       "year": 2025,
-      "venue": "ICLR",
-      "url": "https://arxiv.org/abs/2406.13035",
+      "venue": "EMNLP",
+      "url": "https://doi.org/10.48448/v1xq-f328",
       "group": "efficient",
-      "abstract_en": "D2O dynamically compresses KV cache at layer and token levels with allocation and recall/merge compensation, saving memory and improving long-context throughput without fine-tuning.",
-      "abstract_zh": "D2O 根据不同层的注意力特点分配 KV 缓存预算，并通过相似度判断，对准备丢弃的信息进行召回或合并补偿。它无需微调，在节省显存的同时尽量保留长文本生成效果。",
-      "code": "https://github.com/AIoT-MLSys-Lab/D2O"
-    },
-    {
-      "title": "CrossGET: Cross-Guided Ensemble of Tokens for Accelerating Vision-Language Transformers",
-      "authors": "Dachuan Shi, Chaofan Tao, Anyi Rao, Zhendong Yang, Chun Yuan, Jiaqi Wang",
-      "short_authors": "Dachuan Shi, Chaofan Tao, Anyi Rao, et al.",
-      "year": 2024,
-      "venue": "ICML",
-      "url": "https://arxiv.org/abs/2305.17455",
-      "group": "efficient",
-      "abstract_en": "CrossGET accelerates vision-language Transformers by cross-modally matching and ensembling tokens with efficient soft matching, reducing compute with minimal accuracy loss.",
-      "abstract_zh": "CrossGET 利用图像与文字之间的信息，在推理过程中匹配并合并相近的 token。它研究如何减少视觉语言模型的计算，同时保留检索、描述和问答等任务所需的信息。",
-      "code": "https://github.com/sdc17/CrossGET"
+      "abstract_en": "UNComp uses uncertainty (via truncated matrix entropy) to uncover KV-cache sparsity and perform adaptive compression for long-context inference, greatly shrinking cache while boosting throughput.",
+      "abstract_zh": "UNComp 用矩阵熵分析模型内部信息的分布，据此为不同部分安排不同程度的 KV 缓存压缩。研究也分析哪些注意力头和层与远距离信息检索有关。",
+      "code": "https://github.com/menik1126/UNComp"
     },
     {
       "title": "Rethinking Kullback-Leibler Divergence in Knowledge Distillation for Large Language Models",
@@ -427,6 +430,18 @@
       "code": "https://github.com/wutaiqiang/LLM_KD_AKL"
     },
     {
+      "title": "CrossGET: Cross-Guided Ensemble of Tokens for Accelerating Vision-Language Transformers",
+      "authors": "Dachuan Shi, Chaofan Tao, Anyi Rao, Zhendong Yang, Chun Yuan, Jiaqi Wang",
+      "short_authors": "Dachuan Shi, Chaofan Tao, Anyi Rao, et al.",
+      "year": 2024,
+      "venue": "ICML",
+      "url": "https://arxiv.org/abs/2305.17455",
+      "group": "efficient",
+      "abstract_en": "CrossGET accelerates vision-language Transformers by cross-modally matching and ensembling tokens with efficient soft matching, reducing compute with minimal accuracy loss.",
+      "abstract_zh": "CrossGET 利用图像与文字之间的信息，在推理过程中匹配并合并相近的 token。它研究如何减少视觉语言模型的计算，同时保留检索、描述和问答等任务所需的信息。",
+      "code": "https://github.com/sdc17/CrossGET"
+    },
+    {
       "title": "Structured Pruning for Efficient Generative Pre-trained Language Models",
       "authors": "Chaofan Tao, Lu Hou, Haoli Bai, Jiansheng Wei, Xin Jiang, Qun Liu, Ping Luo, Ngai Wong",
       "short_authors": "Chaofan Tao, Lu Hou, Haoli Bai, et al.",
@@ -436,21 +451,6 @@
       "group": "efficient",
       "abstract_en": "It proposes structured pruning across multiple generative-PLM components using learnable masks and sparse training to extract size-flexible subnets with significant speedups.",
       "abstract_zh": "这项工作为生成模型中的可压缩结构设置可学习掩码，通过稀疏训练识别哪些部分可以删减，再按需求提取不同大小的模型，并进行任务微调。"
-    },
-    {
-      "title": "Compression of Generative Pre-trained Language Models via Quantization",
-      "authors": "Chaofan Tao, Lu Hou, Wei Zhang, Lifeng Shang, Xin Jiang, Qun Liu, Ping Luo, Ngai Wong",
-      "short_authors": "Chaofan Tao, Lu Hou, Wei Zhang, et al.",
-      "year": 2022,
-      "venue": "ACL",
-      "url": "https://arxiv.org/abs/2203.10705",
-      "group": "efficient",
-      "abstract_en": "It adapts quantization to generative PLMs （e.g. GPT-2, BART）, addressing embedding homogenization with token-level contrastive distillation and module-wise dynamic scaling to achieve 13–14× compression at near full precision.",
-      "abstract_zh": "这项工作分析生成模型量化中的两个困难：低精度使词条表示过于相似，不同模块的权重分布又差异较大。它分别用 token 级对比蒸馏和动态量化范围改善这些问题。",
-      "selected_order": 3,
-      "takeaway": "Quantization methods that compress generative language models while preserving generation quality.",
-      "award": "ACL 2022 Outstanding Paper Award",
-      "award_url": "https://aclanthology.org/2022.acl-long.331/"
     },
     {
       "title": "UPop: Unified and Progressive Pruning for Compressing Vision-Language Transformers",
