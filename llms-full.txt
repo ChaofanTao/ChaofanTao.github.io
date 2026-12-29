@@ -148,6 +148,8 @@ SWE-Review turns one-shot patch generation into a generate-review-revise loop: a
 - Paper: https://arxiv.org/abs/2606.03461
 - Code: https://github.com/LegoX/Terminal-Lego
 - Data: https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k
+- Blog: https://intellegox.net/blog/terminal-lego/
+- Featured on HF Blog: https://huggingface.co/blog/rl-environments
 
 Using executable Terminal-Lego tasks, the study finds that teacher task performance does not predict student improvement across the combinations tested. Traces that expose inspection, action and verification transfer better.
 
