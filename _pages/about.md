@@ -2,7 +2,7 @@
 layout: default
 title: About
 permalink: /
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-29
 redirect_from:
   - /about/
   - /about.html
@@ -671,9 +671,11 @@ redirect_from:
         <h3><a href="https://arxiv.org/abs/2612.03336">ProgramGen</a></h3>
         <p>ProgramGen turns repositories into runnable tasks where agents implement a specification or reproduce a reference program from its behavior.</p>
         <div class="home-resources" aria-label="ProgramGen resources">
+          <a href="https://intellegox.net/blog/programgen/">Overview</a>
           <a href="https://arxiv.org/abs/2612.03336">Paper</a>
           <a href="https://github.com/LegoX/ProgramGen">Code</a>
           <a href="https://huggingface.co/datasets/Lego-X/ProgramGen">Data</a>
+          <a href="https://huggingface.co/Lego-X/ProgramGen-27B">Model</a>
         </div>
       </article>
       <article class="home-project">
@@ -681,6 +683,7 @@ redirect_from:
         <h3><a href="https://arxiv.org/abs/2612.00862">LegoReview</a></h3>
         <p>LegoReview uses discussions and edits in past pull requests to verify review findings and build training data for code reviewers.</p>
         <div class="home-resources" aria-label="LegoReview resources">
+          <a href="https://intellegox.net/blog/legoreview/">Overview</a>
           <a href="https://arxiv.org/abs/2612.00862">Paper</a>
           <a href="https://github.com/LegoX/LegoReview">Code</a>
           <a href="https://huggingface.co/datasets/Lego-X/LegoReview-Task">Tasks</a>

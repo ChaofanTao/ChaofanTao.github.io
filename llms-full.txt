@@ -18,7 +18,8 @@ sitemap: false
 - Paper: {{ paper.url }}{% if paper.code %}
 - Code: {{ paper.code }}{% endif %}{% if paper.repository %}
 - Repository: {{ paper.repository }}{% endif %}{% if paper.data %}
-- Data: {{ paper.data }}{% endif %}
+- Data: {{ paper.data }}{% endif %}{% for resource in paper.resources %}
+- {{ resource.label }}: {{ resource.url }}{% endfor %}
 
 {{ paper.abstract_en }}
 

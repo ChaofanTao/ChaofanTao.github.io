@@ -4,7 +4,7 @@ title: "Research"
 description: "Research by Chaofan Tao (陶超凡) in two themes: agentic intelligence, from multimodal reasoning to coding agents built in the open at LegoX; and efficient ML and AI infrastructure, from model compression to systems for training agents."
 permalink: /research/
 research_lang: en
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-29
 og_image: /assets/img/og-image.png
 about:
   - Agentic intelligence

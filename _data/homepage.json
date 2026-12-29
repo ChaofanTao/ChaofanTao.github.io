@@ -15,22 +15,36 @@
       "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
       "authors": "Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King",
       "short_authors": "Conghao Xiong, Chaofan Tao, Jierun Chen, et al.",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "ICLR",
       "url": "https://arxiv.org/abs/2612.03336",
       "group": "agentic",
       "abstract_en": "ProgramGen builds runnable workspaces from real repositories. Agents either implement a specification and run the original tests or reproduce a program from its observable behavior and run generated tests.",
       "abstract_zh": "ProgramGen 将真实代码仓库转化为可运行、可验证的长程编程环境。正向任务要求智能体根据规格实现项目，用原仓库的测试验收。逆向任务隐藏源码，要求智能体复现参考程序的行为，并用自动生成的测试验证。训练仅使用 2,585 条轨迹，就提升了模型在两类任务上的通过率。",
       "takeaway": "Real repositories become tasks in which agents build programs from specifications or reproduce the behavior of a reference program.",
       "code": "https://github.com/LegoX/ProgramGen",
-      "data": "https://huggingface.co/datasets/Lego-X/ProgramGen"
+      "data": "https://huggingface.co/datasets/Lego-X/ProgramGen",
+      "resources": [
+        {
+          "label": "Blog",
+          "url": "https://intellegox.net/blog/programgen/"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/Lego-X/ProgramGen-27B"
+        },
+        {
+          "label": "Docs",
+          "url": "https://programgen-public-docs.pages.dev/"
+        }
+      ]
     },
     {
       "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
       "authors": "Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, Conghao Xiong, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai",
       "short_authors": "Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, …",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "ICLR",
       "url": "https://arxiv.org/abs/2612.00862",
       "group": "agentic",
       "abstract_en": "LegoReview reconstructs the code that reviewers saw and follows each finding through later discussion and edits. From 556,000 merged pull requests, it builds 168,000 review tasks and 60,000 verified trajectories.",
@@ -38,6 +52,10 @@
       "takeaway": "Pull request discussions and revisions reveal which review comments led to fixes and which reviewers withdrew.",
       "code": "https://github.com/LegoX/LegoReview",
       "resources": [
+        {
+          "label": "Blog",
+          "url": "https://intellegox.net/blog/legoreview/"
+        },
         {
           "label": "Tasks",
           "url": "https://huggingface.co/datasets/Lego-X/LegoReview-Task"
@@ -53,6 +71,25 @@
         {
           "label": "Model",
           "url": "https://huggingface.co/Lego-X/LegoReview-35B-A3B"
+        }
+      ]
+    },
+    {
+      "title": "CktFormalizer: Autoformalization of Natural Language into Circuit Representations",
+      "authors": "Jing Xiong, Qi Han, Chenchen Ding, He Xiao, Chaofan Tao, Zunhai Su, Qingyao Yang, Xiachong Feng, Kailai Yang, Ngai Wong",
+      "short_authors": "Jing Xiong, Qi Han, …, Chaofan Tao, …",
+      "year": 2027,
+      "venue": "ICLR",
+      "url": "https://arxiv.org/abs/2605.07782",
+      "group": "agentic",
+      "abstract_en": "CktFormalizer pairs CktLean, a Lean-embedded typed hardware infrastructure with a persistent REPL, with an agentic loop for hardware generation, repair, PPA optimization, and kernel-checked equivalence proofs.",
+      "abstract_zh": "CktFormalizer 在 Lean 中构建了带类型检查与持久 REPL 反馈的硬件基础设施 CktLean，将自然语言需求形式化为可编译至 SystemVerilog 的电路表示，并在智能体循环中结合编译诊断、证明状态、仿真与 PPA 反馈完成硬件生成、修复、优化与等价性证明。",
+      "takeaway": "Typed Lean hardware representations and REPL proof feedback turn compiler, simulation, and PPA diagnostics into actionable signals for circuit-design agents.",
+      "code": "https://github.com/menik1126/NL2Chip",
+      "resources": [
+        {
+          "label": "Project",
+          "url": "https://ckt-formalizer.github.io/"
         }
       ]
     },
