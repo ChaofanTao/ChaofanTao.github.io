@@ -205,7 +205,17 @@
       "abstract_en": "Using executable Terminal-Lego tasks, the study finds that teacher task performance does not predict student improvement across the combinations tested. Traces that expose inspection, action and verification transfer better.",
       "abstract_zh": "Terminal-Lego 把真实问题转成可运行、可检查的终端任务。实验发现，解题更强的教师未必教得更好；明确展示查看信息、行动和验证过程的记录，更有利于学生迁移到新任务。",
       "code": "https://github.com/LegoX/Terminal-Lego",
-      "data": "https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k"
+      "data": "https://huggingface.co/datasets/Lego-X/Terminal-Lego-15k",
+      "resources": [
+        {
+          "label": "Blog",
+          "url": "https://intellegox.net/blog/terminal-lego/"
+        },
+        {
+          "label": "Featured on HF Blog",
+          "url": "https://huggingface.co/blog/rl-environments"
+        }
+      ]
     },
     {
       "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",

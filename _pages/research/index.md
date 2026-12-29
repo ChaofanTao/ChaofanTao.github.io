@@ -105,7 +105,7 @@ about:
         <h3><a href="https://intellegox.net/blog/terminal-lego/">What Makes Interaction Trajectories Effective for Training Terminal Agents?</a></h3>
         <span class="research-blog-date">Jun 2026</span>
       </div>
-      <p>Why the strongest solver is not always the best teacher, and how environment-grounded traces improve transfer.</p>
+      <p>Why the strongest solver is not always the best teacher, and how environment-grounded traces improve transfer. Featured in Hugging Face's <a href="https://huggingface.co/blog/rl-environments">RL Environments on the Hub</a> post.</p>
     </li>
     <li class="research-blog-item">
       <div class="research-blog-head">
