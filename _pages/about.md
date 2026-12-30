@@ -2,7 +2,7 @@
 layout: default
 title: About
 permalink: /
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 redirect_from:
   - /about/
   - /about.html
