@@ -242,16 +242,6 @@ RoboCodeX is a tree-structured multimodal code generation framework that decompo
 
 中文摘要：RoboCodeX 把高层指令拆成针对具体物体的操作，考虑物体如何抓取、移动及相关安全约束，再生成控制代码。研究通过仿真和真实机器人实验检查这种做法的效果与迁移能力。
 
-### NAVERO: Unlocking Fine-Grained Semantics for Video-Language Compositionality
-
-- Venue: arXiv 2024
-- Authors: Chaofan Tao, Gukyeong Kwon, Varad Gunjal, Hao Yang, Zhaowei Cai, Yonatan Dukler, Ashwin Swaminathan, R Manmatha, Colin Jon Taylor, Stefano Soatto
-- Paper: https://arxiv.org/abs/2408.09511
-
-NAVERO introduces the AARO benchmark and negative-text augmentation with a negative-augmented matching loss to improve video-language compositional understanding and retrieval.
-
-中文摘要：NAVERO 检查视频语言模型能否分清物体、动作及其关系。它构造动作或关系不符的文本作为对照，并利用这些容易混淆的描述训练模型，改善细致理解与视频检索。
-
 
 
 ## Efficient ML & AI Infrastructure
